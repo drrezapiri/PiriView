@@ -1,0 +1,106 @@
+{
+  "fixture_format": "piriview.ai.ai00-example",
+  "fixture_version": 1,
+  "purpose": "Synthetic pairing/split semantics; no patient data or file bytes.",
+  "cases": [
+    {
+      "case_id": "case_a1",
+      "patient_group_id": "group_a",
+      "inputs": {
+        "image": "input_a1"
+      },
+      "targets": {
+        "tissues": {
+          "reference_id": "ref_a1",
+          "annotation_revision": 1,
+          "role": "reference",
+          "completeness": "partial",
+          "coverage": "one_selected_plane"
+        }
+      }
+    },
+    {
+      "case_id": "case_a2",
+      "patient_group_id": "group_a",
+      "inputs": {
+        "image": "input_a2"
+      },
+      "targets": {
+        "tissues": {
+          "reference_id": null,
+          "annotation_revision": null,
+          "role": "reference",
+          "completeness": "missing",
+          "coverage": null
+        }
+      }
+    },
+    {
+      "case_id": "case_b1",
+      "patient_group_id": "group_b",
+      "inputs": {
+        "image": "input_b1"
+      },
+      "targets": {
+        "tissues": {
+          "reference_id": "ref_b1",
+          "annotation_revision": 1,
+          "role": "reference",
+          "completeness": "complete_negative",
+          "coverage": "whole_declared_task_input"
+        }
+      }
+    },
+    {
+      "case_id": "case_c1",
+      "patient_group_id": "group_c",
+      "inputs": {
+        "image": "input_c1"
+      },
+      "targets": {
+        "tissues": {
+          "reference_id": "ref_c1",
+          "annotation_revision": 1,
+          "role": "reviewed_correction",
+          "completeness": "complete_positive",
+          "coverage": "whole_declared_task_input"
+        }
+      }
+    }
+  ],
+  "split_examples": [
+    {
+      "name": "group_disjoint",
+      "train_groups": [
+        "group_a"
+      ],
+      "validation_groups": [
+        "group_b"
+      ],
+      "test_groups": [
+        "group_c"
+      ],
+      "expected": "Group-disjoint; missing/partial targets still need task eligibility review."
+    },
+    {
+      "name": "leakage",
+      "train_cases": [
+        "case_a1"
+      ],
+      "validation_cases": [
+        "case_a2"
+      ],
+      "test_cases": [
+        "case_c1"
+      ],
+      "expected": "Reject: group_a crosses partitions."
+    }
+  ],
+  "experiment_requirements": [
+    "Freeze content hashes and annotation revisions for DatasetSnapshot.",
+    "Define 2D slice task before treating a slice reference as complete.",
+    "Keep complete-negative, missing and partial distinct.",
+    "Pin dataset/split/recipe/runtime/initialization digests.",
+    "Exclude test groups from preprocessing fitting and model selection."
+  ]
+}

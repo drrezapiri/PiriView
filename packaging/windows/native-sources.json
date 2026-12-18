@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Qt",
+    "version": "6.11.2",
+    "source": "https://download.qt.io/official_releases/qt/6.11/6.11.2/single/qt-everywhere-src-6.11.2.tar.xz",
+    "source_sha256": "6dcfbca271d76a6502741a2c0dc6fc98ef7dd0b7b4cfd0abcebb285a86a26f33"
+  },
+  {
+    "name": "FFmpeg",
+    "version": "9.0.2",
+    "source": "https://ffmpeg.org/releases/ffmpeg-9.0.2.tar.xz",
+    "source_sha256": "8c3850283eb25fa026482078a04051e0be17347b09ef81a0849bec15a96e002e"
+  },
+  {
+    "name": "FFmpeg for Qt",
+    "version": "7.1.5",
+    "source": "https://ffmpeg.org/releases/ffmpeg-7.1.5.tar.xz",
+    "source_sha256": "de668509caf9e35e3cd162473441fdb29538c6d96ed080292b3cf9e6fc5d558f"
+  },
+  {
+    "name": "GEOS",
+    "version": "3.14.1",
+    "source": "https://download.osgeo.org/geos/geos-3.14.1.tar.bz2",
+    "source_sha256": "3c20919cda9a505db07b5216baa980bacdaa0702da715b43f176fb07eff7e716"
+  },
+  {
+    "name": "OpenSSL",
+    "version": "3.5.10",
+    "source": "https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz",
+    "source_sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
+  }
+]

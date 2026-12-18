@@ -1,0 +1,20 @@
+PiriView educational materials
+Copyright © 2026 Reza Piri
+
+The owner's manual text, application screenshots, diagrams, synthetic data,
+tutorial generators and demonstration exports (including spreadsheets and
+CSV examples) are licensed under GNU GPL version 3 only (GPL-3.0-only).
+See LICENSE for the complete terms and warranty disclaimer. The editable
+manual sources are in docs/, FAQ.md and tools/manual/ in the matching source
+edition. Keep the synthetic inputs and generators with the exercise files.
+
+Third-party rights remain with their holders. The manual uses DejaVu Sans
+(see DejaVu.txt for Bitstream Vera and Arev notices). Spreadsheet examples
+were written with XlsxWriter (see XlsxWriter.txt). Depicted operating system
+controls and third-party marks retain their respective rights. No rights to
+clinical data, external datasets or models are granted by these materials.
+
+PiriView is developed for medical imaging research and educational purposes.
+It has not been validated for clinical diagnostic use. Users are responsible
+for independently verifying results and determining suitability for their
+intended application.

@@ -1,0 +1,100 @@
+{
+  "fixture_format": "piriview.ai.ai00-example",
+  "fixture_version": 1,
+  "purpose": "Synthetic contract only; no trained backend or scientific claim.",
+  "component": {
+    "component_id": "example_region_assessment",
+    "task": "multi_output",
+    "inputs": [
+      {
+        "name": "image",
+        "kind": "image",
+        "required": true,
+        "spatial_dimensions": 3,
+        "channels": [
+          {
+            "name": "scalar",
+            "quantity": "intensity",
+            "unit": "unknown"
+          }
+        ],
+        "geometry": "original_reviewed_grid"
+      },
+      {
+        "name": "region",
+        "kind": "labelmap",
+        "required": true,
+        "spatial_dimensions": 3,
+        "geometry": "reviewed_same_grid_as:image",
+        "labels": [
+          {
+            "value": 0,
+            "name": "background"
+          },
+          {
+            "value": 1,
+            "name": "region"
+          }
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "name": "category",
+        "kind": "category",
+        "required": true,
+        "spatial_dimensions": null,
+        "classes": [
+          "class_a",
+          "class_b"
+        ],
+        "target_definition": "Synthetic class example"
+      },
+      {
+        "name": "score",
+        "kind": "scalar",
+        "required": true,
+        "spatial_dimensions": null,
+        "quantity": "synthetic_score",
+        "unit": "1",
+        "target_definition": "Synthetic continuous outcome, not a clinical score or measured area."
+      }
+    ],
+    "adapter": {
+      "id": "example.fake",
+      "api_version": 1
+    },
+    "capabilities": {
+      "infer": {
+        "status": "supported",
+        "reason": "In-memory fake only; not installed application support."
+      },
+      "train_from_scratch": {
+        "status": "unsupported",
+        "reason": "No trainer/weights/checkpoint."
+      },
+      "initialize_pretrained": {
+        "status": "unsupported",
+        "reason": "No trainer/weights/checkpoint."
+      },
+      "resume_checkpoint": {
+        "status": "unsupported",
+        "reason": "No trainer/weights/checkpoint."
+      }
+    }
+  },
+  "cases": [
+    {
+      "name": "aligned_image_and_mask",
+      "expected": "Type-compatible; real execution unavailable."
+    },
+    {
+      "name": "same_shape_different_frame_without_review",
+      "expected": "Geometry incompatible."
+    },
+    {
+      "name": "probability_image_as_labelmap",
+      "expected": "Port mismatch; no implicit thresholding."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+#include "version.h"
+1 ICON "PiriView.ico"
+1 VERSIONINFO
+FILEVERSION PV_NUMERIC
+PRODUCTVERSION PV_NUMERIC
+FILEOS 0x40004
+FILETYPE 1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904B0"
+  BEGIN
+   VALUE "CompanyName", "Reza Piri\0"
+   VALUE "FileDescription", "PiriView\0"
+   VALUE "ProductName", "PiriView\0"
+   VALUE "FileVersion", PV_VERSION
+   VALUE "ProductVersion", PV_VERSION
+   VALUE "LegalCopyright", L"Copyright \x00A9 2026 Reza Piri\0"
+   VALUE "OriginalFilename", "PiriView.exe\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x409, 1200
+ END
+END

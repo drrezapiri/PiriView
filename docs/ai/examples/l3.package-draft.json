@@ -1,0 +1,282 @@
+{
+  "format": "piriview.ai",
+  "schema_version": "2.0",
+  "kind": "package_draft",
+  "required_features": [],
+  "extensions": {},
+  "package_id": "l3_body_composition",
+  "model_version": "1.0",
+  "display_name": "L3 Body Composition",
+  "publisher_card": {
+    "authors": [
+      "Example research group"
+    ],
+    "organization": null,
+    "license": null,
+    "references": [],
+    "status": "experimental",
+    "intended_use": "Synthetic metadata for testing the package schema only.",
+    "training": {
+      "framework": "nnU-Net v2",
+      "software_versions": null,
+      "date": null,
+      "cases_used": 0,
+      "source_cohort_size": 0,
+      "dataset_description": "Synthetic schema example. No training was performed.",
+      "partition": null,
+      "training_slice_rule_description": "Middle slice based on occupied slices in manual L3 annotation.",
+      "optimization": null,
+      "augmentation": null
+    },
+    "annotation": {
+      "annotator": "Synthetic example",
+      "independent_review": false
+    },
+    "evidence": {
+      "source": "publisher_statement",
+      "internal_metric": null,
+      "independent_quantitative_test": null,
+      "qualitative_review": null
+    },
+    "limitations": [
+      "Illustrative only. No weights, clinical data or performance estimates."
+    ],
+    "undocumented_fields": [
+      "organization",
+      "license",
+      "training.software_versions",
+      "training.partition",
+      "training.optimization",
+      "training.augmentation",
+      "evidence.independent_quantitative_test",
+      "training.date",
+      "evidence.internal_metric",
+      "evidence.qualitative_review"
+    ]
+  },
+  "components": [
+    {
+      "component_id": "lumbar_localization",
+      "task": "segmentation",
+      "inputs": [
+        {
+          "name": "image",
+          "kind": "image",
+          "required": true,
+          "spatial_dimensions": 3,
+          "channels": [
+            {
+              "name": "CT",
+              "quantity": "ct_attenuation",
+              "unit": "HU"
+            }
+          ],
+          "geometry": "original_reviewed_grid"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "labels",
+          "kind": "labelmap",
+          "required": true,
+          "spatial_dimensions": 3,
+          "labels": [
+            {
+              "value": 0,
+              "name": "background"
+            },
+            {
+              "value": 1,
+              "name": "L1"
+            },
+            {
+              "value": 2,
+              "name": "L2"
+            },
+            {
+              "value": 3,
+              "name": "L3"
+            },
+            {
+              "value": 4,
+              "name": "L4"
+            },
+            {
+              "value": 5,
+              "name": "L5"
+            }
+          ],
+          "geometry": "same_as:image",
+          "coverage": "whole_input"
+        }
+      ],
+      "adapter": {
+        "id": "nnunet.v2",
+        "api_version": 1,
+        "framework": "nnunetv2",
+        "qualified_runtime_profile": null,
+        "dataset_id": "2",
+        "configuration": "3d_lowres",
+        "folds": [
+          "0"
+        ],
+        "checkpoint_name": "checkpoint_best.pth",
+        "test_time_augmentation": false,
+        "preprocessing_owner": "adapter"
+      },
+      "artifacts": [
+        {
+          "artifact_id": "lumbar_localization.checkpoint",
+          "role": "checkpoint",
+          "path": null,
+          "size_bytes": null,
+          "sha256": null
+        },
+        {
+          "artifact_id": "lumbar_localization.plans",
+          "role": "plans",
+          "path": null,
+          "size_bytes": null,
+          "sha256": null
+        },
+        {
+          "artifact_id": "lumbar_localization.dataset_metadata",
+          "role": "dataset_metadata",
+          "path": null,
+          "size_bytes": null,
+          "sha256": null
+        }
+      ],
+      "capabilities": {
+        "infer": {
+          "status": "supported",
+          "reason": "Publisher describes inference; artifacts/runtime still require verification."
+        },
+        "train_from_scratch": {
+          "status": "undocumented",
+          "reason": "No training recipe supplied."
+        },
+        "initialize_pretrained": {
+          "status": "undocumented",
+          "reason": "Plans/topology not checked."
+        },
+        "resume_checkpoint": {
+          "status": "undocumented",
+          "reason": "Optimizer state/environment not checked."
+        }
+      }
+    },
+    {
+      "component_id": "body_composition",
+      "task": "segmentation",
+      "inputs": [
+        {
+          "name": "image",
+          "kind": "image",
+          "required": true,
+          "spatial_dimensions": 2,
+          "channels": [
+            {
+              "name": "CT",
+              "quantity": "ct_attenuation",
+              "unit": "HU"
+            }
+          ],
+          "geometry": "original_reviewed_grid"
+        }
+      ],
+      "outputs": [
+        {
+          "name": "labels",
+          "kind": "labelmap",
+          "required": true,
+          "spatial_dimensions": 2,
+          "labels": [
+            {
+              "value": 0,
+              "name": "background"
+            },
+            {
+              "value": 1,
+              "name": "Muscle"
+            },
+            {
+              "value": 2,
+              "name": "VAT"
+            },
+            {
+              "value": 3,
+              "name": "SAT"
+            }
+          ],
+          "geometry": "same_as:image",
+          "coverage": "selected_plane"
+        }
+      ],
+      "adapter": {
+        "id": "nnunet.v2",
+        "api_version": 1,
+        "framework": "nnunetv2",
+        "qualified_runtime_profile": null,
+        "dataset_id": "3",
+        "configuration": "2d",
+        "folds": [
+          "0"
+        ],
+        "checkpoint_name": "checkpoint_best.pth",
+        "test_time_augmentation": false,
+        "preprocessing_owner": "adapter"
+      },
+      "artifacts": [
+        {
+          "artifact_id": "body_composition.checkpoint",
+          "role": "checkpoint",
+          "path": null,
+          "size_bytes": null,
+          "sha256": null
+        },
+        {
+          "artifact_id": "body_composition.plans",
+          "role": "plans",
+          "path": null,
+          "size_bytes": null,
+          "sha256": null
+        },
+        {
+          "artifact_id": "body_composition.dataset_metadata",
+          "role": "dataset_metadata",
+          "path": null,
+          "size_bytes": null,
+          "sha256": null
+        }
+      ],
+      "capabilities": {
+        "infer": {
+          "status": "supported",
+          "reason": "Publisher describes inference; artifacts/runtime still require verification."
+        },
+        "train_from_scratch": {
+          "status": "undocumented",
+          "reason": "No training recipe supplied."
+        },
+        "initialize_pretrained": {
+          "status": "undocumented",
+          "reason": "Plans/topology not checked."
+        },
+        "resume_checkpoint": {
+          "status": "undocumented",
+          "reason": "Optimizer state/environment not checked."
+        }
+      }
+    }
+  ],
+  "lineage": {
+    "parent_packages": [],
+    "experiment_ref": null
+  },
+  "unresolved": [
+    "Example only. No model files or trained weights are supplied.",
+    "Qualified runtime and verified input quantity required before execution.",
+    "License/trust require review."
+  ]
+}

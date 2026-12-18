@@ -1,0 +1,181 @@
+Q-A1-1	How can I repair an installation without losing my projects?
+Q-A1-2	Which files survive uninstall?
+Q-A1-3	How can I verify that the standalone installation runs without a system Python?
+Q-A1-4	What if an older shortcut already belongs to a different installation?
+Q-A2-1	What does diagnostic exit 2 mean?
+Q-A2-2	Which parts of the diagnostic ZIP should I review before sharing?
+Q-B1-1	How do I reopen a hidden palette?
+Q-B1-2	Why does the available tool set change between workspaces?
+Q-B1-3	Where do I find tools when I change workspace or resize the window?
+Q-B2-1	Does maximizing a viewport change the other views?
+Q-B2-2	How do I expand a series group without changing the displayed image?
+Q-C1-1	Why did a labelmap appear as a normal image?
+Q-C1-2	What happens to open views when I choose Replace workspace?
+Q-C1-3	Why do files from one folder appear as separate series?
+Q-C1-4	What should I keep with a detached header or an Analyze file?
+Q-C2-1	Why can a mask with the same matrix be displaced?
+Q-C2-2	How do I inspect an independent segmentation before associating it?
+Q-C2-3	Can two masks with identical dimensions still be misaligned?
+Q-C3-1	What happens to dependent objects when I remove a series?
+Q-C3-2	How can I inspect one slice without copying patient identifiers?
+Q-D1-1	Why is there only one image series?
+Q-D1-2	How can I check rescaling on import?
+Q-E1-1	Which gesture pans instead of changing the slice?
+Q-E1-2	How can I undo an accidental display rotation?
+Q-E1-3	How do I restore a useful view after pan, rotation or zoom?
+Q-E2-1	Does changing the window change my ROI mean?
+Q-E2-2	Why are PET values unavailable as SUV?
+Q-E3-1	Why does only one view scroll?
+Q-E3-2	When should I remove a coordinate link?
+Q-F1-1	How many slices contribute to a projection?
+Q-F1-2	Why are thin structures visible outside the label?
+Q-F1-3	Why does a label differ from the thick-slab projection?
+Q-F2-1	How do I transfer an oblique orientation to linked views?
+Q-F2-2	What can I measure on a resampled plane?
+Q-G1-1	When does CT/CT fusion require manual alignment?
+Q-G1-2	Why must I reopen Fusion after changing a source?
+Q-G1-3	How can I tell whether my overlay is aligned?
+Q-G1-4	Why do I need to reopen Fusion after changing a source?
+Q-G2-1	Can I hide an overlay without losing alignment?
+Q-G2-2	Which source supplies a fused ROI value?
+Q-H1-1	How do I edit a measurement already on the image?
+Q-H1-2	How do I draw a new ROI inside another ROI?
+Q-H1-3	How do I tell which source an ROI measured?
+Q-H1-4	Where is the angle tool mentioned in the guide?
+Q-H2-1	Why did Smart ROI include nearby tissue?
+Q-H2-2	Can I extend an existing Smart ROI with another seed?
+Q-I1-1	Can a segmentation be shown on a second series?
+Q-I1-2	How do I combine labelmaps with overlapping voxels?
+Q-I1-3	Why can I see a label but not paint into it?
+Q-I2-1	Is brush size measured in pixels or millimetres?
+Q-I2-2	Which changes can I undo after switching tools?
+Q-J1-1	How do I constrain growth to the intended slices?
+Q-J1-2	What happens when a threshold touches a locked label?
+Q-J1-3	Why did growth cross a boundary or stop early?
+Q-J2-1	Why does brush diameter affect a seed estimate?
+Q-J2-2	How do I undo the last seed without undoing an accepted mask?
+Q-J2-3	What should I do when the sampling neighbourhood exceeds its local budget?
+Q-J3-1	How do I correct a key before applying interpolation?
+Q-J3-2	What changes when I follow image edges?
+Q-J3-3	Can Replace clear voxels outside the drawn contour?
+Q-K1-1	Why does opening remove a thin connection?
+Q-K1-2	How do I compare a package result with its original?
+Q-K1-3	How do I remove islands while preserving a narrow connection?
+Q-K2-1	How do I move an island to an existing label?
+Q-K2-2	Why does a small island remain after filtering?
+Q-L1-1	Does cropping preserve physical coordinates?
+Q-L1-2	Can I mask both sources of a fusion?
+Q-L1-3	How do I verify that a cropped mask still lines up?
+Q-M1-1	What is the difference between region positions and finite samples?
+Q-M1-2	When should I capture a slice?
+Q-M1-3	Why is a result blank or different from the displayed intensity?
+Q-M2-1	How do underflow and overflow affect entropy?
+Q-M2-2	Is the surface area computed from a smoothed mesh?
+Q-M2-3	Why is variation unavailable for a constant region?
+Q-M3-1	When can I report SUVbw peak?
+Q-M3-2	Why are FDG metrics unavailable for another tracer?
+Q-M3-3	Can I treat generic intensities as calibrated HU?
+Q-M4-1	What do Dice and HD95 show when one mask is empty?
+Q-M4-2	Why can pooled and equal-case overlap differ?
+Q-M4-3	Can I average surface distances by pooling TP, FP and FN?
+Q-M5-1	Can I change decimals without recalculating results?
+Q-M5-2	Why is my saved run different from current settings?
+Q-N1-1	Why does a masked series fail to open in 3D?
+Q-N1-2	How can I reduce mesh cost without changing my segmentation?
+Q-N1-3	Why does a change made in 2D not appear in the open 3D window?
+Q-N1-4	Why does a remote session fail the desktop OpenGL check?
+Q-N2-1	What does the cut face show outside my segmentation?
+Q-N2-2	When should I use MIP or MinIP?
+Q-N3-1	How does a heatmap choose its value range?
+Q-N3-2	What should I do when a large volume exceeds available memory?
+Q-N4-1	How do I keep the target centred throughout a video?
+Q-N4-2	Why can an MP4 fail after the preview works?
+Q-N4-3	Can a rotation video reveal annotations or study details?
+Q-O1-1	Can I draw a path without a segmentation?
+Q-O1-2	Why do neighbouring points move while editing an anchor?
+Q-O1-3	How do I confirm a vessel diameter against its orthogonal section?
+Q-O2-1	Where should I add a guidance point?
+Q-O2-2	How do I recover when tracking exceeds its search budget?
+Q-O3-1	How is reconstruction angle different from display rotation?
+Q-O3-2	Why do orthogonal markers appear to overlap?
+Q-O3-3	Can I use a projected CPR as an anatomical measurement plane?
+Q-O4-1	How is equivalent diameter calculated?
+Q-O4-2	How do I verify the contour used at a narrowing?
+Q-O5-1	Can I edit segmentation on an orthogonal section?
+Q-O5-2	What must I save before leaving a case?
+Q-P1-1	Why is Load Volumes disabled?
+Q-P1-2	Do I need separate masks for the two sources?
+Q-P1-3	Which voxels enter the quick defect percentage?
+Q-P2-1	Which class receives a voxel at the cutoff?
+Q-P2-2	Why do some voxels in the lung mask have no class?
+Q-P3-1	How do I reconcile quick and detailed percentages?
+Q-P3-2	Can I delete a result without deleting the original mask?
+Q-P3-3	What causes “No classified perfusion volume”?
+Q-Q1-1	How do I associate an image and a mask with one case?
+Q-Q1-2	Can I change case fields after importing cases?
+Q-Q1-3	Why can I open a case but not save or assign it?
+Q-Q2-1	What happens to unsaved work when I change cases?
+Q-Q2-2	Why can I not mark this case Ready?
+Q-Q3-1	What is the difference between a reference snapshot and portable data?
+Q-Q3-2	Can I update a dataset without overwriting an earlier revision?
+Q-Q4-1	Which permissions does a Reviewer have?
+Q-Q4-2	How do I handle a returned case that has changed?
+Q-Q4-3	Why does a registered reviewer still have a pending invitation?
+Q-Q5-1	How can I retry a partial batch run?
+Q-Q5-2	Can I calculate statistics on accepted predictions?
+Q-R1-1	When must I be online to install an engine?
+Q-R1-2	Will unregistering an engine delete an external environment?
+Q-R1-3	Can I use a compatible engine I installed separately?
+Q-R2-1	Why does an engine pass a CPU check but fail GPU discovery?
+Q-R2-2	How do I recover from a partial installation?
+Q-R2-3	Does a working CPU engine also establish CUDA compatibility?
+Q-S1-1	Why are some cases excluded from training?
+Q-S1-2	Can I change input channel order without remapping cases?
+Q-S1-3	What must be saved before I can start training?
+Q-S2-1	How can I keep related cases out of different partitions?
+Q-S2-2	When must I reprocess a dataset?
+Q-S2-3	Can I change preprocessing after all folds have run?
+Q-S3-1	How are selected slices represented for training?
+Q-S3-2	Which settings are controlled by the engine plan?
+Q-S4-1	Does the same transform apply to images and labels?
+Q-S4-2	How do I reproduce a saved augmentation recipe?
+Q-S4-3	How do I keep intensity transforms from altering target labels?
+Q-S5-1	Can I resume after cancelling one fold?
+Q-S5-2	When does a changed setting require a restart?
+Q-S6-1	Which folds can I include in a portable model?
+Q-S6-2	Does Save Model also register it for local inference?
+Q-T1-1	Can I import a standard external nnU-Net directory?
+Q-T1-2	What should I verify before allowing a model to load?
+Q-T1-3	Why can a registered model still be unavailable for inference?
+Q-T1-4	Does importing a model mean that it is safe to execute?
+Q-T2-1	Does a workflow JSON contain the trained weights?
+Q-T2-2	Can I chain predictions from different registered models?
+Q-T3-1	How do I reject an incorrect prediction?
+Q-T3-2	What happens when I cancel a running prediction?
+Q-U1-1	Which data remain external to a project?
+Q-U1-2	Can I use Save As on a managed case?
+Q-U1-3	Can I recover a project after moving its images?
+Q-U2-1	Why is the replacement image rejected?
+Q-U2-2	Can an earlier project be opened under a different identity?
+Q-U2-3	Can I substitute a new file with the same name?
+Q-V1-1	Why is an empty series folder absent?
+Q-V1-2	How can I preserve segment names when reopening NIfTI?
+Q-V1-3	What should I inspect before sharing an export?
+Q-V2-1	Why is a virtual fusion missing from image export?
+Q-V2-2	How do I distinguish actual zeros from invalid masked samples?
+Q-W1-1	What does Automatic quality change during navigation?
+Q-W1-2	How can I restore original locator colors?
+Q-W1-3	Which changes survive restart and how can I reset them?
+Q-W2-1	Which tool settings follow my profile?
+Q-W2-2	What happens when a preference file is damaged?
+Q-X1-1	Do I need an account to edit images?
+Q-X1-2	Why is Work offline unavailable after changing computers?
+Q-X1-3	Why did my project list change after switching accounts?
+Q-X1-4	Can I switch back to local use while the account service is unreachable?
+Q-X2-1	Why does the same username fail to open an older project?
+Q-X2-2	Can an administrator automatically recover a lost local identity?
+Q-Y1-1	Does Find next search every document?
+Q-Y1-2	How do I cite the exact version I used?
+Q-Y1-3	Can I find instructions and citation information offline?
+Q-Y2-1	What information is safe in a bug report?
+Q-Y2-2	Where should I report a suspected security issue privately?

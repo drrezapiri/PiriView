@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: software
+abstract: >-
+  PiriView is an open-source medical imaging platform for image visualization,
+  segmentation, quantitative analysis, specialized imaging workflows and
+  artificial intelligence research.
+keywords:
+  - medical imaging
+  - segmentation
+  - quantitative imaging
+  - research software
+message: "Citation is voluntary. Cite the version you used and record its source revision or installer digest."
+title: "PiriView"
+authors:
+  - family-names: Piri
+    given-names: Reza
+version: "0.1.0"
+license: GPL-3.0-only
+repository-code: "https://github.com/drrezapiri/PiriView"

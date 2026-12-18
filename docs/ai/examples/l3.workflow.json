@@ -1,0 +1,132 @@
+{
+  "format": "piriview.ai",
+  "schema_version": "2.0",
+  "kind": "workflow",
+  "required_features": [],
+  "extensions": {},
+  "workflow_id": "lumbar_body_composition",
+  "revision": 1,
+  "parent_revision": null,
+  "display_name": "L3 body composition",
+  "inputs": [
+    {
+      "name": "image",
+      "kind": "image",
+      "required": true,
+      "spatial_dimensions": 3,
+      "channels": [
+        {
+          "name": "CT",
+          "quantity": "ct_attenuation",
+          "unit": "HU"
+        }
+      ],
+      "geometry": "original_reviewed_grid"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "vertebrae",
+      "kind": "labelmap",
+      "required": true,
+      "spatial_dimensions": 3,
+      "from": "localize.labels"
+    },
+    {
+      "name": "selected_plane",
+      "kind": "plane",
+      "required": true,
+      "spatial_dimensions": 2,
+      "from": "select.plane"
+    },
+    {
+      "name": "tissues",
+      "kind": "labelmap",
+      "required": true,
+      "spatial_dimensions": 2,
+      "from": "segment.labels"
+    }
+  ],
+  "nodes": [
+    {
+      "node_id": "localize",
+      "operation": "model.infer",
+      "operation_version": 1,
+      "component": {
+        "package_id": "l3_body_composition",
+        "model_version": "1.0",
+        "component_id": "lumbar_localization",
+        "package_sha256": null
+      },
+      "parameters": {}
+    },
+    {
+      "node_id": "select",
+      "operation": "geometry.select_label_slice",
+      "operation_version": 1,
+      "parameters": {
+        "target_label": "$target_label",
+        "slice_rule": "$slice_rule",
+        "manual_slice_override": null
+      }
+    },
+    {
+      "node_id": "segment",
+      "operation": "model.infer",
+      "operation_version": 1,
+      "component": {
+        "package_id": "l3_body_composition",
+        "model_version": "1.0",
+        "component_id": "body_composition",
+        "package_sha256": null
+      },
+      "parameters": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": "input.image",
+      "to": "localize.image"
+    },
+    {
+      "from": "input.image",
+      "to": "select.image"
+    },
+    {
+      "from": "localize.labels",
+      "to": "select.labels"
+    },
+    {
+      "from": "select.image",
+      "to": "segment.image"
+    }
+  ],
+  "parameters": {
+    "target_label": {
+      "type": "enum",
+      "choices": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5"
+      ],
+      "value": "L3"
+    },
+    "slice_rule": {
+      "type": "enum",
+      "choices": [
+        "voxel_centroid_nearest_even",
+        "extent_midpoint_nearest_even"
+      ],
+      "value": "voxel_centroid_nearest_even"
+    }
+  },
+  "policies": {
+    "missing_target": "stop_for_review",
+    "ambiguous_numbering": "stop_for_review",
+    "empty_tissue_prediction": "failure",
+    "output_adoption": "review_new_owners",
+    "scientific_warning": "Synthetic example assumes L3-only training; other levels require explicit research review and evaluation."
+  }
+}

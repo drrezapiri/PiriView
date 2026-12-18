@@ -1,0 +1,16 @@
+include *.md CITATION.cff LICENSE account.example.json
+include licenses/*.txt docs/*.md docs/ai/MODEL_REGISTRY.md
+include requirements/engine-cpu.in
+include docs/ai/examples/*.json docs/ai/examples/README.md
+include tests/*.py ci/*.py tools/ci_*.py tools/ci_timings.json
+recursive-include tests/fixtures *.json
+# Only synthetic plaintext regression markers. Never include a model directory by glob.
+include tests/fixtures/ai/legacy_l3_duplicate/nnUNet_results/Dataset002_LumbarVertebrae/nnUNetTrainer__nnUNetPlans__3d_lowres/fold_0/checkpoint_best.pth
+include tests/fixtures/ai/legacy_l3_duplicate/nnUNet_results/Dataset003_L3BodyComposition/nnUNetTrainer__nnUNetPlans__2d/fold_0/checkpoint_best.pth
+include tests/fixtures/ai/legacy_l3_duplicate/nnUNet_results/ImportedSource/nnUNet_results/Dataset002_LumbarVertebrae/nnUNetTrainer__nnUNetPlans__3d_lowres/fold_0/checkpoint_best.pth
+include tests/fixtures/ai/legacy_l3_duplicate/nnUNet_results/ImportedSource/nnUNet_results/Dataset003_L3BodyComposition/nnUNetTrainer__nnUNetPlans__2d/fold_0/checkpoint_best.pth
+include supabase/config.toml supabase/migrations/*.sql supabase/functions/username-login/index.ts
+recursive-include packaging/windows *.py *.c *.rc *.nsi *.iss *.ps1 *.json *.md *.txt
+include docs/catalogue.json docs/manual/*.md docs/reference/*.md docs/assets/manual/*.png
+include tools/manual/*.py tools/manual/*.md tools/manual/*.tsv tools/manual/*.json
+include tools/source_snapshot.py

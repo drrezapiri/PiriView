@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.1",
+  "model_id": "l3_body_composition",
+  "display_name": "L3 Body Composition",
+  "version": "1.0",
+  "task": "segmentation",
+  "pipeline": {
+    "description": "Whole CT to lumbar localization to selected slice to tissue segmentation",
+    "stages": [
+      {
+        "stage_id": "lumbar_localization",
+        "order": 1,
+        "dataset": "2",
+        "configuration": "3d_lowres",
+        "fold": "0",
+        "checkpoint": "checkpoint_best.pth",
+        "dimensionality": "3D"
+      },
+      {
+        "stage_id": "body_composition",
+        "order": 2,
+        "dataset": "3",
+        "configuration": "2d",
+        "fold": "0",
+        "checkpoint": "checkpoint_best.pth",
+        "dimensionality": "2D",
+        "depends_on": "lumbar_localization"
+      }
+    ]
+  },
+  "scientific_registry": {
+    "definition": {
+      "developer": "Regression fixture",
+      "status": "experimental"
+    }
+  }
+}

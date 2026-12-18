@@ -1,0 +1,2408 @@
+A1-881FAFD3	Per-user Windows setup
+A1-B7B1343C	Private interpreter
+A1-30E81158	Python installation
+A1-4C2767C1	Remove managed installation
+A1-753EB96F	Shortcut migration on repair
+A1-A3157BD3	Upgrade identity
+A1-E714B611	Optional Inno wizard action • Create a desktop shortcut
+A1-62FC590A	Optional Inno wizard action • Launch PiriView
+A1-5D93566D	Select Windows setup components • Desktop shortcut
+A1-1CE66EDA	Select Windows setup components • PiriView desktop and 3D
+A1-9059F58E	Start menu shortcut • Licenses
+A1-5C04D1BC	Start menu shortcut • PiriView
+A1-F8B8B44F	Start menu shortcut • PiriView Diagnostics
+A2-B014676F	Account-free launch
+A2-2B3ADD72	Guarded shutdown
+A2-476B1477	Installed payload integrity
+A2-127A33A4	Windows graphics diagnosis
+A2-66D5248D	Migrate legacy project
+A2-55B9430B	Accept project invitation?
+A2-BF17AC96	Bind project identity?
+A2-64266EE7	Stopping TRAIN execution
+A2-3E3266F5	Stopping owned AI jobs
+B1-B1BAF2ED	Attribution indicator
+B1-86668A3A	Cursor coordinates and values
+B1-EF74156F	Restore window geometry
+B1-01E0F6B3	Switch tool palettes
+B1-F67B8614	Active workspace • Standard Viewer
+B1-58F2303C	AI • Main Window
+B1-651A0469	Active workspace
+B1-FBEEF1B8	Active workspace
+B1-2DA30A1E	Cancel •
+B1-5478CEA4	Cancel • Effect Progress
+B1-8FB96EE4	Close settings
+B1-CB50B1D0	Curtain
+B1-EA8FE472	Display settings
+B1-3BE08B87	File
+B1-49AA6B0F	Fit
+B1-F76D201E	Image navigation
+B1-7D8E2A68	Overlay
+B1-BEDC344A	Palette selector • Open 3D palette
+B1-8803186F	Palette selector • Open AI palette
+B1-90EF9267	Palette selector • Open Assignment palette
+B1-6E89EFB0	Palette selector • Open Batch palette
+B1-A402EFDE	Palette selector • Open Measure palette
+B1-C54EFCEC	Palette selector • Open Segmentation palette
+B1-526D2095	Palette selector • Open Statistics palette
+B1-D55D9BA4	Settings • Main Window
+B1-AB69704D	Show / hide tool palettes
+B1-311E32E1	Applying segment effect
+B1-F82FA5D0	Choose segmentation
+B1-458EC6FC	Select the source Batch project for Administrator access
+B1-481FA7CC	Dismiss the active attached panel
+B1-1671B971	Preparing associated image previews
+B1-0681952C	Updating segmentation associations
+B2-BF07B4A3	Initial collage
+B2-FE700CB3	Thumbnail refresh
+B2-6067ECE9	Layout 1+2
+B2-70B10A77	Layout 1+3
+B2-CED60077	Layout 1×1
+B2-C495058F	Layout 1×2
+B2-29CF66FA	Layout 2×2
+B2-AC273095	1+2
+B2-986E23E6	1+3
+B2-12F6BBD9	1×1
+B2-A79F6243	1×2
+B2-0B6F9ABF	2×2
+B2-AA29D3BE	Maximize or restore cell outside a drawing operation
+C1-FEE2C71B	Add or replace
+C1-57E8D352	Analyze pair
+C1-6E16A6AA	Classic DICOM
+C1-695A8E7E	Compressed DICOM
+C1-5303A734	Enhanced multiframe DICOM
+C1-3FFAFA8D	FreeSurfer
+C1-3A3A245A	MetaImage
+C1-5CECB592	NIfTI
+C1-2551EDE9	NRRD
+C1-D74C8A32	Raster input
+C1-B95FB620	bulk role • Ignore
+C1-BCD0590B	bulk role • Image
+C1-BB6C754F	bulk role • Segmentation only
+C1-B1DD2CD7	mode • Add to current workspace
+C1-EF43ABA4	mode • Replace workspace — clear all previous state
+C1-ABA72C0D	orientation • Axial
+C1-AF022644	orientation • Coronal
+C1-5CA8FEE9	orientation • Sagittal
+C1-C39E98C1	Add files
+C1-A3686F5A	Add folder
+C1-48A7376E	Clear list
+C1-E960DB50	Confirm CT modality
+C1-DE5393F3	I reviewed the coordinate assumptions and every selected mask/image association
+C1-22F01BE7	Import Preview Dialog • Cancel
+C1-EC011203	Import Preview Dialog • Ok
+C1-4F54D231	Import Preview Dialog • orientation
+C1-08F4B8C1	Import Preview Dialog • series
+C1-213A4BE4	Import Preview Dialog • slider
+C1-3D8EF97A	Import Review Dialog • Cancel
+C1-F7BC142D	Import Review Dialog • Ok
+C1-DC5EBA0E	Import Review Dialog • Source / component
+C1-F829E126	Open mode
+C1-0875E81E	Open… • Main Window
+C1-54C35001	Prepare and preview
+C1-FACC9D45	Remove selected
+C1-6D6888B8	Set selected role…
+C1-398D3D9A	Add files to this batch
+C1-C400F849	Add folder
+C1-D611599C	Choose an already-open image
+C1-18E11708	Open selection
+C1-987BC910	Open the selection dialog
+C1-CFC76F52	Decoding images and validating labels… The current workspace is unchanged
+C1-1A28EA5B	Inspecting additions to the pending batch
+C1-3F4CECB0	Reading segmentation labels
+C2-D6501B2C	Match segmentation to image
+C2-46F2AB56	Separate extra scalar components
+C2-A0CFEE03	options • Original segmentation — retain original geometry
+C2-853DB635	options • Proposed correction: Swap X/Z and reverse Z
+C2-3CF88284	Associate with images
+C2-4BC58362	Coordinate Links Dialog • Close
+C2-C67011B3	Geometry Review Dialog • Cancel
+C2-7D72F83D	Geometry Review Dialog • Ok
+C2-5A58009F	Link coordinates
+C2-66B0B65F	Link with:
+C2-A0CB3F80	Original segmentation — retain original geometry
+C2-A50081FA	Preview selected against source image
+C2-A64539BA	Remove link
+C2-27F32FD3	Review geometry
+C2-CDA99EF8	These series are already aligned in patient coordinates
+C2-7AE2B177	Use selected option
+C2-AB58121C	Segmentation orientation requires review
+C2-93ED35AE	Series coordinate link
+C2-C67E5136	Preparing geometry comparison
+C3-B75241F5	Remove a series
+C3-43A7942D	Copy report
+C3-457A83A1	Copy slice metadata
+C3-2BC22BF1	Edit fusion alignment
+C3-8345C60F	Export masked result
+C3-1D1E93AE	Main Window • series list
+C3-A7871C04	Quantitative calibration
+C3-3135E86F	Remove series
+C3-83EDD86C	Remove series
+C3-D1BAB5D5	Series Details Dialog • Close
+C3-33D62FFF	Series details
+C3-38C081F8	Remove series
+C3-BDB5F57E	Series details
+C3-0E32BFD1	Load the selected catalogue item in the active cell
+C3-843FC5BD	Open series-specific actions
+C3-6729FAA4	Request the segmentation reference
+C3-30128FC1	Collapse the group or select the parent
+C3-50BB97CC	Expand a series group
+C3-B502F4B6	Toggle the current series group
+D1-189249FE	Review a single reconstructed series
+E1-4B6A2F58	Fit
+E1-85634B00	Fit image
+E1-3076CBE2	Image navigation
+E1-09B8E75F	Overlay
+E1-763C6E7A	Pan / move image
+E1-7B12A5B6	Reset W/L
+E1-9BF449E6	Zoom in
+E1-1858935A	Zoom out
+E1-674C5ACA	Activate viewport
+E1-A02B89E5	Change selected slice using the focused cell slider
+E1-84E6A01B	Open the slice menu for copying metadata
+E1-ED31E07E	Pan and suppress the context menu
+E1-2EE36CC2	Pan in navigation mode
+E1-7182DA02	Pan with the middle button
+E1-F0153045	Rotate display by 0.5° per logical horizontal pixel
+E1-3E6174EF	Step from the current slider value
+E1-65213005	Step through slices
+E1-DDC7E102	Zoom at pointer
+E1-CA9B85A7	Reset the display rotation
+E1-5544A866	Restore angle at the start of the active drag
+E1-6F5326EC	Rotate display by 90°
+E1-8586F57E	Rotate display by −90°
+E2-F949B8A6	PET units
+E2-BCD741BE	CT display preset • Custom
+E2-1923F16D	CT display preset • Default
+E2-44F78D9E	colormap • Grayscale
+E2-40653C69	colormap • Hot
+E2-9FD6286B	colormap • Inverse Gray
+E2-6CA5E758	colormap • Rainbow
+E2-3D40C07D	Apply • Pet Controls
+E2-F7B54BA7	CT display preset
+E2-53BEB2B9	Colormap
+E2-4E79F8CB	Display settings
+E2-20821A2A	Reset • Pet Controls
+E2-1D433AEC	Source value
+E2-E316ED7A	Source value
+E2-BC5EB11D	Window / Level
+E2-E637D2F4	Adjust active scalar window and level
+E2-DC3CBDC6	Apply the edited scalar range
+E2-3B12C40A	Bone display
+E2-65F5FC3A	Brain display
+E2-C8B441C4	Liver display
+E2-1C74557B	Lung display
+E2-181CAFA1	Soft Tissue display
+E2-ED8E720F	Stroke display
+E3-D32807F9	Synchronized navigation
+E3-E22C870A	Clear crosshair
+E3-7EC055CA	Coordinate links
+E3-DCDEEE87	Crosshair
+E3-A2DEC3E7	Crosshair settings
+E3-53102EF4	Locator planes
+E3-EF3FD59B	Sync scrolling
+E3-21C8CBD6	Sync settings
+E3-BE56781E	View
+E3-9F2DD52F	Place or move the linked crosshair
+F1-DFF8B168	Physical thickness to samples
+F1-B348BE35	Extract plane • Axial
+F1-1AC3A0B5	Extract plane • Coronal
+F1-B615A99E	Extract plane • Sagittal
+F1-51DDD7DA	Slab • Average
+F1-B09A8886	Slab • MIP
+F1-AC99C954	Slab • MinIP
+F1-2AC84FFA	Slab • Off
+F1-70D74C93	Orientation button • Axial
+F1-BD153CC3	Orientation button • Coronal
+F1-8B4E3587	Orientation button • Sagittal
+F1-3A760FA1	Slab
+F1-60AD50E1	Slab settings
+F1-2957A051	Thickness
+F2-102C97E3	Oblique stack geometry
+F2-2AE80C96	Projected oblique plane
+F2-128CE94B	Also apply orientation to visible synced views
+F2-39258824	Apply selected preview to
+F2-6BF1BC21	Apply to cell
+F2-EE710BB8	Cancel • Oblique Window
+F2-414728CA	Level
+F2-74FB16D5	Oblique MPR
+F2-7220E093	Patient X, °
+F2-8A84B1AF	Patient Y, °
+F2-10138763	Patient Z, °
+F2-62E43239	Reset orientation
+F2-515401D4	Scroll step
+F2-31E60298	Width
+F2-98BB1CF3	Oblique MPR
+F2-D9C7DE6E	Browse parallel planes
+F2-97D53F02	Move common planning point
+F2-AFCD2B61	Pan selected planning image
+F2-A9059E7E	Rotate the reference plane
+F2-916883AF	Zoom the planning image
+G1-120C4080	CT and CT alignment
+G1-C3818A91	Other scalar overlay
+G1-F711AC8F	PET and CT fusion
+G1-361EAFF3	Translation sign conventions
+G1-6299C6DD	Add fused series
+G1-6041C0C8	CT level
+G1-B64BA468	CT reference
+G1-49694A37	CT width
+G1-415E5A1D	Cancel • Fusion Window
+G1-6F3AB35D	Fused overlay
+G1-35219383	I have reviewed and accept this fused-image alignment
+G1-5BC5A1D5	Reset to original coordinates
+G1-CEEFD4F7	Rotate X, °
+G1-E11EF7FE	Rotate Y, °
+G1-8F5C8A73	Rotate Z, °
+G1-F7F0DF58	Series name
+G1-609F99B7	Show manual alignment controls
+G1-1EACC87C	X · left (+), mm
+G1-75FEAF8D	Y · posterior (+), mm
+G1-6240A495	Z · head (+), mm
+G2-8340F366	Fused ROI values
+G2-AEFC600B	Save fusion state
+G2-BD4610A0	Overlay mapping • PET uptake
+G2-8967ACFD	Overlay mapping • Scalar / material · sequential
+G2-B63B5A0A	Overlay mapping • Signed material · blue–orange
+G2-C76169AD	CT window / level
+G2-FAA1AB58	Create fused image
+G2-BE1DA224	Curtain
+G2-4F5BC6BF	Curtain
+G2-80A89EA0	Edit pair alignment
+G2-1DB5AAEF	Fusion settings
+G2-247B51F9	Overlay mapping
+G2-80E3AE0F	Overlay opacity
+G2-72B07B4F	Reveal overlay
+G2-76DB78C4	Show fused overlay
+G2-F57E6D71	Move the visible fusion curtain within its hit area
+H1-F7CCFB94	Choose an implemented measurement tool
+H1-D07311D2	Apply reviewed ROI (Enter)
+H1-804702F0	Arrow
+H1-13429E89	Cancel ROI preview (Escape)
+H1-FB64F84B	Circle ROI
+H1-F4617178	Delete selected measurement (Delete)
+H1-F7094DFE	Distance ruler
+H1-546B813D	Ellipse ROI
+H1-9618AEA7	Measurement Presenter • list
+H1-8141ECB4	Measurement Text Dialog • Cancel
+H1-66AF0DC5	Measurement Text Dialog • Ok
+H1-E2147BD5	Measurement list context menu • Delete
+H1-17D0B53F	Measurement list context menu • Move down
+H1-A0599A92	Measurement list context menu • Move up
+H1-28CA4F6B	Measurement list context menu • Rename / edit note…
+H1-D514A0C8	Move selected measurement down
+H1-D2D93CE3	Move selected measurement up
+H1-2544B005	Name
+H1-96ED799C	Optional note, up to 500 characters
+H1-F83C587D	Polygon ROI
+H1-DBED861C	Redo measurement edit (Ctrl+Shift+Z)
+H1-83758942	Rename / edit measurement note (F2)
+H1-5028C191	Select / edit measurement
+H1-8F3BE336	Show / hide values beside the cursor
+H1-CFAEED63	Text box
+H1-325493B9	Undo measurement edit (Ctrl+Z)
+H1-7F6F7AEC	Add polygon points
+H1-0170A924	Begin inside an existing measurement
+H1-EDAF6F28	Draw a closed ROI
+H1-C1C04F03	Draw from tail to tip
+H1-920ED216	Edit annotation text
+H1-B141B8D0	Edit text for this measurement
+H1-EB62E4C5	Finish polygon draft
+H1-D1E17625	Measure a line in the current plane
+H1-959DE1E2	Open measurement actions
+H1-B6B8F89B	Position a text annotation
+H1-382E3F05	Set centre and radius
+H1-12C7B208	Set ellipse extent from centre
+H1-1BE52105	Cancel the current annotation
+H1-79A86DEE	Delete selected measurement
+H1-36417F24	Edit measurement text
+H1-A48DACCE	Finish polygon using the keypad
+H1-304FFC59	Finish the current polygon
+H1-52DFF1C9	Redo measurement edit
+H1-A06B2C0C	Remove the most recent vertex
+H1-8E74DC72	Repeat the undone measurement edit
+H1-3C717786	Undo measurement edit
+H1-243C039C	Diameter
+H1-6D060B17	Distance
+H1-BF9D8AB6	Long dimension
+H1-94CEB234	Perpendicular dimension
+H1-9C5ADA34	ROI • Area
+H1-28CD50F1	ROI • Finite count
+H1-19225283	ROI • Maximum
+H1-CA3BF373	ROI • Mean
+H1-39F6BF06	ROI • Median
+H1-F31CA4CF	ROI • Minimum
+H1-6A25C49F	ROI • P25
+H1-8DF07F0D	ROI • P5
+H1-F4D97BF1	ROI • P75
+H1-895224B9	ROI • P95
+H1-C8A1E3DC	ROI • Pixel count
+H1-EC06859C	ROI • Population SD
+H1-B1D1AD0C	Radius
+H2-CCE713A9	Freeze magnetic guidance
+H2-D1698EF8	Limit accumulated Smart ROI
+H2-5ED04D25	Smart growth tolerance
+H2-BA830155	Magnetic guidance • Current window
+H2-A190C4EE	Magnetic guidance • Source values
+H2-E034C991	Add to ROI
+H2-5A65DCCD	Close Magnetic contour for review (Enter)
+H2-3152401A	Each Smart seed samples a fresh local range within this radius; 0 uses the clicked pixel
+H2-75C3032A	Edit Magnetic / Smart contour points
+H2-D747DAC1	Freehand ROI
+H2-413A4020	Higher values follow stronger edges; anchors still need review
+H2-3DE2988D	Magnetic ROI
+H2-FE2636B7	Magnetic guidance
+H2-248DC590	Magnetic guide smoothing in physical space; original intensities remain unchanged
+H2-FA934FBF	Magnetic search beyond the anchor pair; closer anchors reduce unwanted detours
+H2-BFC17687	Maximum combined area in square centimetres. Growth stops at the limit for review; the exist
+H2-C096F255	ROI guidance settings
+H2-CFFB954E	Restore ROI guidance defaults
+H2-FAB6BB05	Smart ROI
+H2-1095D1D8	Smart minimum tolerance in original source units, independent of W/L
+H2-7E4D400F	Smart tolerance is the larger of this multiple of local SD and minimum tolerance
+H2-23F76C09	Estimate a Smart ROI from the seed neighbourhood
+H2-0368CDEB	Guide Magnetic ROI
+I1-559E09AB	Merge labelmaps
+I1-504523CA	Per-image label selection
+I1-8E8AB33C	Segment locking
+I1-81A0BACB	Segment visibility
+I1-409E179A	If masks overlap • Earlier listed segmentation wins
+I1-DC16DA2D	If masks overlap • Later listed segmentation wins
+I1-C5A146E2	If masks overlap • Stop and report overlaps
+I1-33E1B9E5	Segmentation mode • Manual
+I1-E9F16790	Segmentation mode • Semi-automatic
+I1-502B7399	+ New label
+I1-0E461BA1	+ New segmentation
+I1-3ACF4F08	Add already-open images
+I1-B7CF235B	All labels… / … label(s)…
+I1-1AEADA70	Associated series
+I1-B89CF973	Association Dialog • Cancel
+I1-CFDB41AF	Association Dialog • Ok
+I1-2F170D34	Association Dialog • Show
+I1-FE81F876	Case ID (no patient identifiers)
+I1-DAFD04D5	Combine
+I1-FA92C5C5	Combine Segmentations Dialog • Cancel
+I1-CBE98656	Combine Segmentations Dialog • Ok
+I1-DE996B87	Combined segmentation
+I1-94D1C3F4	Complete multiclass labelmap
+I1-4A4D654C	Delete segment
+I1-8C187E3E	Export segmentation
+I1-70202C93	First source slice
+I1-544DDF33	I reviewed the selected images and labels, including any pending associations
+I1-C658EBDA	If masks overlap
+I1-EE771EC0	Image + multiclass mask (AI training)
+I1-1799B4E7	Image + selected binary mask (AI training)
+I1-83812381	Include segment names (review for identifiers)
+I1-8F697805	Label Selection Dialog • Cancel
+I1-33352A1A	Label Selection Dialog • Ok
+I1-5E16577C	Label Selection Dialog • list
+I1-4EDD5773	Last source slice
+I1-E13E3403	Preview
+I1-1CF21A01	Redo segmentation action
+I1-E7822133	Rename segment
+I1-23A65AA2	Segment color
+I1-73C58513	Segmentation details
+I1-0D436216	Segmentation mode
+I1-D6D126E0	Segmentations to combine
+I1-58475F62	Selected segment as binary mask
+I1-4A1A17DA	Training Export Dialog • Cancel
+I1-EAA04522	Training Export Dialog • Ok
+I1-672D8D9D	Undo segmentation action
+I1-125C2AC0	Use background
+I1-6EAF80B0	Use overlay
+I1-CF836AE9	Visibility is shared across this image’s views. Slabs show labels on the centre plane
+I1-A8987B0E	Associated series
+I1-13363A7F	Choose labels for this image
+I1-249214E1	Choose parent folder for the new training case
+I1-D774CE8E	Combine segmentations
+I1-44C1DDF3	Export image + segmentation for AI training
+I1-28EF3117	Export segmentation
+I1-0A6A48BA	New label
+I1-7A540FB3	New segmentation
+I1-E3B53707	Rename segment
+I1-BE19CD09	Cancel editing
+I1-9D5A5BA5	Delete selected segment after confirmation
+I1-B83238A3	Redo segmentation
+I1-57CBA621	Rename active segment
+I1-8D95EC53	Repeat undone segmentation change
+I1-E8AA3B11	Undo segmentation after pending seeds
+I1-2F03DB7A	Delete segment
+I1-BF060913	Replace segmentation export?
+I1-616A5A2F	Combining original-grid segmentations
+I1-142FB71F	Writing and verifying the original image and mask
+I1-DFD5B277	Writing the original-grid segmentation
+I2-180DDC2A	Physical brush diameter
+I2-73F9BA0C	Brush
+I2-0EB0AA42	Brush diameter in millimetres
+I2-BC48571E	Eraser
+I2-4E54CA00	Cancel the active segment gesture
+I2-6DB49949	Paint editable label along the stroke
+I2-CAC7D097	Remove editable mask voxels
+J1-CDB94A4C	2D growth neighbours
+J1-D3A7568B	3D growth budget
+J1-6A4E7955	3D scope switch
+J1-190AC9C7	Connectivity • 4 (edges)
+J1-C6C3D473	Connectivity • 8 (+ corners)
+J1-5CA6EAFC	Current-slice threshold operation • Add
+J1-085B9911	Current-slice threshold operation • Remove
+J1-5F749DE3	Segment effect extent • Current slice
+J1-155E0F3D	Segment effect extent • Slice range
+J1-9D201929	Segment effect extent • Whole volume
+J1-F3F03C8A	Semi-automatic segmentation tool • Seeded grow · 2D
+J1-C40C8C1B	Semi-automatic segmentation tool • Threshold brush
+J1-1CA53B3D	Semi-automatic segmentation tool • Threshold · slice / 3D
+J1-1230736E	Apply slice
+J1-0C023D3B	Connectivity
+J1-70B1AC5F	Current-slice threshold operation
+J1-9FD33528	Max. area
+J1-BD81EA95	Max. volume
+J1-6CB65019	Maximum overlay threshold
+J1-190B5E3C	Maximum threshold
+J1-C7AB6AD4	Min. contacts
+J1-C6D55AEE	Minimum overlay threshold
+J1-D56E4BE3	Minimum threshold
+J1-0C9902EC	Segment effect extent
+J1-72BCAACF	Semi-automatic segmentation tool
+J2-E598E70D	Bounded local shape analysis
+J2-DB647F84	Multi-seed refresh
+J2-0753A3C8	Physical seed sample
+J2-84B6725B	Robust adaptive limits
+J2-7C8DFCA4	Sampling warning recovery
+J2-86CCF199	Shared shape prior
+J2-6B6C187B	3D grow connectivity • 26 (+ edges/corners)
+J2-D50DDF2F	3D grow connectivity • 6 (faces)
+J2-CD70B7A6	Growth • Compact / near-spherical
+J2-379FECED	Growth • Free
+J2-42B00BB7	Semi-automatic segmentation tool • Seeded grow · 3D
+J2-3EBEC392	Threshold • Adaptive from seed
+J2-10FFF978	Threshold • Manual HU range
+J2-742A2248	Accept preview
+J2-0BC8A4AD	Cancel preview
+J2-16545136	Growth
+J2-A5F08E3D	Pick seed
+J2-C31C435C	Preview before Apply
+J2-2E811433	Preview seeds and HU ranges
+J2-4CA6DE1D	Re-estimate all seed ranges
+J2-3DFEF233	Remove selected seed
+J2-51641065	Shape strength
+J2-A914F7A0	Threshold
+J2-9099BD39	Undo last seed
+J2-E0DECDB6	Add a seed to the pending preview
+J2-57C4AF82	Undo the latest pending Smart seed before mask history
+J3-0B53400D	Apply reviewed contours
+J3-2D21961A	Replace across the key interval
+J3-4149B54C	Magnetic interpolation operation • Add
+J3-BEBFD3AD	Magnetic interpolation operation • Remove
+J3-691474A9	Magnetic interpolation operation • Replace between keys
+J3-7521F349	Semi-automatic segmentation tool • Magnetic contours
+J3-F330D591	Apply interpolation
+J3-CC1F9407	Cancel • Contour Controls
+J3-7ADCF047	Close key
+J3-F7A9BB0F	Delete key
+J3-ECF2D871	Draw key
+J3-2E67528F	Edit key
+J3-A64AF9E2	Follow image edges
+J3-315AEE2E	Guidance settings
+J3-EA3E7D1A	Magnetic interpolation operation
+J3-722C873C	Magnetic key slices
+J3-2A2FD810	Maximum interpolation displacement
+J3-C1229217	Next key
+J3-C2FD657E	Previous key
+J3-4F8A99F5	Place magnetic contour anchors
+J3-D4B8142D	Recompute the boundary and release for one undoable edit
+J3-CDCAFD55	Delete a magnetic contour key
+J3-12E95C6E	Edge attraction
+J3-23C24614	Search margin
+J3-46CFD277	Smoothing
+K1-054079E9	Hole filling scope
+K1-6BA8BA2F	Island size boundary
+K1-E62F08B6	Ordered packages
+K1-B5169400	Closing
+K1-53A2B64C	Dilate
+K1-51B38479	Erode
+K1-DD33B92E	Extent • All 3 planes
+K1-BC3C7DAD	Extent • Current slice
+K1-EDF65F80	Extent • Every slice (2D)
+K1-E620C7E6	Extent • True 3D
+K1-DA449F28	Fill holes
+K1-0465293D	Gaussian smooth
+K1-97A0AA74	Keep largest island
+K1-08B02DBE	Opening
+K1-7B76C27C	Plane • Axial
+K1-2186F972	Plane • Coronal
+K1-1D6E1D89	Plane • Sagittal
+K1-ED9E408F	Remove small islands
+K1-CD8518C9	Segmentation mode • Post-processing
+K1-B13C6182	Tool • Keep largest
+K1-87A2CF51	Tool • Remove small
+K1-5A6A8528	Add Step
+K1-BED2524B	Apply • Postprocess Controls
+K1-CD256E1D	Cancel • Package Progress
+K1-9E2D8782	Down
+K1-56341715	Extent
+K1-0A33F580	Max. hole
+K1-709CC473	New package
+K1-24057C27	Operation to add
+K1-DA83E2EF	Ordered processing steps
+K1-CB56D851	Package Editor • Cancel
+K1-CBFEC7D8	Package Editor • Save
+K1-083784E7	Package name
+K1-54EEC5B7	Plane
+K1-86BD9569	Radius
+K1-346D519F	Remove • Package Editor
+K1-4D5D2323	Tool
+K1-A0B9E284	Up • Package Editor
+K1-C6FEC1D4	Applying Postprocessing Package
+K1-7C169F6D	Postprocessing Package Editor
+K2-79B74E0B	Connected component identities
+K2-5AEE1143	Reassign connected elements
+K2-47A2B50E	Delete selected elements
+K2-972A0FBC	Destination segment
+K2-55E6175C	Elements
+K2-166AD423	Elements Dialog • Close
+K2-5DDD3111	Move selected to existing segment
+K2-FC84EEAA	Move selected to new segment
+K2-4BCC833E	Refresh elements
+K2-4A6AEAEC	Select to highlight; double-click to locate in the active native view
+K2-76F70678	Move Elements
+K2-7B792A08	Segment Elements
+K2-5D78CA27	Locate the selected component
+K2-3042CFCF	Delete Elements
+K2-138E3164	Finding connected regions
+L1-6FBA3E10	Mask capture
+L1-4E3B9E4C	Preserve crop geometry
+L1-99A4A1A8	Publish derived volumes
+L1-8EC811A0	Cancel / Close
+L1-C4EA6047	Create • Mask Volume Dialog
+L1-302782DD	Crop to selected region
+L1-CEECB208	Export result
+L1-6A3CFFDB	Mask Volume
+L1-C75F0400	Mask Volume Dialog • labels
+L1-C5A62D92	Output series name
+L1-352A82E7	Segmentation
+L1-B3B4FD3D	Mask Volume
+L1-72235822	Preparing masked numerical volumes
+M1-B90DB40A	Run quantitative analysis
+M1-F1F97A6D	Segment extent • Captured slice
+M1-864C6DB9	Segment extent • Whole volume
+M1-278EAA1D	Statistics region type • ROI(s)
+M1-284DF20D	Statistics region type • Segment(s)
+M1-61156DD7	3D oriented-box intermediate axis
+M1-BC3AA475	3D oriented-box long axis
+M1-A75E300D	3D oriented-box short axis
+M1-B74B7863	Area
+M1-C689E30C	Available scopes:
+M1-8E784A15	Axial maximum length
+M1-CD4A3DA2	Axial maximum slice
+M1-B568BA4E	Axial perpendicular width
+M1-EB40681F	CT range area
+M1-123E1A68	CT range fraction
+M1-947C03D4	CT range samples
+M1-AA12FE24	CT range volume
+M1-1108454E	Cancel • Statistics Palette
+M1-619B8F98	Capture slice
+M1-4B2147C9	Centroid X (LPS)
+M1-C39967B6	Centroid Y (LPS)
+M1-12E63B96	Centroid Z (LPS)
+M1-9C7FDD4D	Copy table
+M1-B89B9E92	Coronal maximum length
+M1-3D8603F0	Coronal maximum slice
+M1-4C50BC6C	Coronal perpendicular width
+M1-1BC70AB8	Covered samples
+M1-5B875DAC	Details / Debug
+M1-199F73EB	Excluded samples
+M1-8EA9D42E	Expand or collapse
+M1-1BF8A74E	Expand table
+M1-7FF033AE	Filtered area
+M1-CF9A53D3	Filtered fraction
+M1-6FEA4471	Filtered maximum
+M1-9C779E10	Filtered mean
+M1-DD9519CD	Filtered minimum
+M1-A81EDC26	Filtered samples
+M1-C0E3629B	Filtered volume
+M1-DFDBCBFA	Finite samples
+M1-B12BB2F2	Interquartile range
+M1-825872E7	Maximum
+M1-B424D341	Maximum 3D diameter
+M1-BB4A3DDF	Mean
+M1-650BA7CA	Median
+M1-B2E9DFF2	Median absolute deviation
+M1-4C3153FB	Minimum
+M1-358D773E	Open results
+M1-AE82E396	P1 • Statistics Metric Settings
+M1-AD9219CD	P10
+M1-FEA23249	P25
+M1-96A99587	P5 • Statistics Metric Settings
+M1-010205C9	P75
+M1-6FB2FFF0	P90
+M1-2ABB8AA1	P95
+M1-57A04DB7	P99
+M1-1BA1CCCC	Population SD
+M1-BDF6E668	Population excess kurtosis
+M1-38640964	Population skewness
+M1-CA47BA0E	Population variance
+M1-3DE88D29	Project statistics preset
+M1-52902E37	Region Selector • items
+M1-6E95A8E4	Region positions
+M1-2AF46AD0	Remove preset
+M1-D6795637	Run • Statistics Palette
+M1-1B7D663B	Sagittal maximum length
+M1-B4E416D6	Sagittal maximum slice
+M1-8D1FF765	Sagittal perpendicular width
+M1-027A83B2	Save preset
+M1-25B6FE10	Segment extent
+M1-1374B031	Statistics Palette • table
+M1-DAAD97C3	Statistics region type
+M1-7CAD8436	Statistics source
+M1-F52CF7EF	Surface-to-volume ratio
+M1-1149480C	Uncovered positions
+M1-A61BBF5E	Volume
+M1-0AE0B572	Voxel-face sphericity
+M1-68AE60C9	Voxel-face surface area
+M1-B0C8C8F0	Save statistics preset
+M1-7E558EB5	Statistics details
+M1-4D009F1D	Area
+M1-F8094309	Covered samples
+M1-E34917A6	Excluded samples
+M1-510DB8A0	Finite samples
+M1-3E7C8315	Interquartile range
+M1-8582B03F	Maximum
+M1-E96C388F	Mean
+M1-86DDAE0D	Median
+M1-ADA7BF14	Minimum
+M1-68937C01	P25
+M1-CDDC7F3E	P5
+M1-92E963C1	P75
+M1-CCEF7A70	P95
+M1-58DBBD97	Population SD
+M1-A3D8EBF4	Population variance
+M1-053F64C2	Region positions
+M1-A8104272	Uncovered positions
+M1-288F49AC	Volume
+M2-4557C47F	Histogram bin accounting
+M2-EEC29359	Zoom and recomputation
+M2-70FDAA7F	binning • Bin count
+M2-7F40FC6B	binning • Bin width
+M2-DC2E7E4E	Apply histogram
+M2-64E8397C	Bins
+M2-83EA4793	Cumulative
+M2-05C895C2	Custom view range
+M2-F65F0291	Fit
+M2-283152D9	Histogram Editor • Bins
+M2-7EBD832D	Histogram Editor • Bins
+M2-AB251F63	Histogram bins
+M2-8FE8D264	Histogram entropy
+M2-3062B146	Histogram uniformity
+M2-20342AD0	Histogram vertical axis
+M2-9E206155	Reset / Auto
+M2-A1C81AF9	Reset preview
+M2-94A51668	Summary markers
+M2-EBD0C41E	Vertical axis
+M2-6767D133	3D oriented-box intermediate axis
+M2-1A0C8F19	3D oriented-box long axis
+M2-BE17EBFF	3D oriented-box short axis
+M2-1CFFF6E1	Axial maximum length
+M2-74E92531	Axial maximum slice
+M2-613B89B9	Axial perpendicular width
+M2-65C6C839	Centroid X (LPS)
+M2-60292B2D	Centroid Y (LPS)
+M2-B16BA63D	Centroid Z (LPS)
+M2-237F9E6F	Coronal maximum length
+M2-9733749D	Coronal maximum slice
+M2-050182BC	Coronal perpendicular width
+M2-FB8223E7	Count
+M2-63584597	Cumulative count
+M2-0B4F5D77	Cumulative fraction
+M2-08EB82F7	Density
+M2-05C0BC2E	Fraction
+M2-D34B0432	Histogram entropy
+M2-15B092E3	Histogram uniformity
+M2-350959FF	Maximum 3D diameter
+M2-2B54351A	Median absolute deviation
+M2-209191E7	Overflow
+M2-A80A1151	P1
+M2-8E1F87CC	P10
+M2-B9908540	P90
+M2-0878D774	P99
+M2-338C00BE	Percent
+M2-5E5D95F7	Population excess kurtosis
+M2-9F24B0B3	Population skewness
+M2-AB69E3F1	Sagittal maximum length
+M2-9F95EB46	Sagittal maximum slice
+M2-B2D48D4F	Sagittal perpendicular width
+M2-2E81A495	Surface-to-volume ratio
+M2-0A83B2E7	Underflow
+M2-43ACD937	Voxel-face sphericity
+M2-27B71D5E	Voxel-face surface area
+M3-25978385	Material calibration gate
+M3-4DD6D83F	CT preset • Custom HU range
+M3-F82D3C8E	CT preset • Muscle range
+M3-5E301954	CT preset • SAT range
+M3-6D77E3C5	CT preset • VAT range
+M3-2C1A8DE1	Confirmed tracer • FDG
+M3-E6A007DE	Confirmed tracer • other
+M3-EC21EDB2	Confirmed tracer • unknown
+M3-652FA5A2	Filter units • Original source units
+M3-EEB51AD7	Filter units • SUVbw
+M3-D447D983	Original pixel values • PET activity: Bq/mL → SUVbw
+M3-349FE9BB	Original pixel values • Unknown / clear declaration
+M3-48A0EDC5	Original pixel values • Verified CT HU
+M3-46CE0360	Original pixel values • Verified source SUVbw
+M3-CB6F02BF	PET uptake-volume selection • At least X% of the segmentation’s SUVmax
+M3-4C8B8049	PET uptake-volume selection • Entire segmentation
+M3-23AC17B4	PET uptake-volume selection • SUV at least…
+M3-96E6C745	Pixel decay reference • ADMIN
+M3-C3A8FF09	Pixel decay reference • START
+M3-42DEBB06	CT preset
+M3-71BB951E	Calibration Dialog • Cancel
+M3-65807878	Calibration Dialog • Ok
+M3-12160F70	Confirmed tracer
+M3-ECF3C497	FDG metabolic volume
+M3-4912E5F6	FDG total lesion glycolysis
+M3-15EAA93B	Filter units
+M3-63364A86	HU maximum (inclusive)
+M3-C8F7FA4F	HU minimum (inclusive)
+M3-BC73F405	Include CT range metrics
+M3-1D1BC480	Include PET metrics
+M3-F90AC234	Injection → pixel reference (s)
+M3-5F4DCDE9	Maximum (inclusive)
+M3-415C1644	Minimum (inclusive)
+M3-E8DBE353	Net administered dose (MBq)
+M3-58A87B7C	Original pixel values
+M3-2341A71E	PET selected uptake volume
+M3-11ED553A	PET uptake × volume
+M3-B98CCA70	PET uptake-volume selection
+M3-D3BD8C19	Patient weight (kg)
+M3-9BEF785B	Pixel decay reference
+M3-96AAC68E	Primary source
+M3-7CC9EB64	Quantitative calibration
+M3-4E03035B	Radionuclide half-life (s)
+M3-BAE0E397	SUV threshold / Percentage of SUVmax (%)
+M3-7E487C76	SUVbw maximum
+M3-BC965600	SUVbw mean
+M3-8AB8E70E	SUVbw peak (1 mL)
+M3-4202F35C	Series calibration
+M3-C0B877AB	Source / evidence note
+M3-C0BA4354	Verified
+M3-90918601	Review quantitative source calibration
+M3-62B911D5	Series calibration
+M3-125A3A01	CT range area
+M3-A5E1CCD9	CT range fraction
+M3-DBC20BCD	CT range samples
+M3-0C120E3A	CT range volume
+M3-0C36041D	FDG metabolic volume
+M3-BBAA3EC2	FDG total lesion glycolysis
+M3-D59A8CD6	Filtered area
+M3-0CF2E235	Filtered fraction
+M3-493A3733	Filtered maximum
+M3-DCBBC40D	Filtered mean
+M3-601F84DA	Filtered minimum
+M3-2A408EC1	Filtered samples
+M3-0E829BEF	Filtered volume
+M3-3467AA26	PET selected uptake volume
+M3-2AE5B590	PET uptake × volume
+M3-8BC1A24A	SUVbw activity conversion
+M3-B853EE24	SUVbw maximum
+M3-3C1B7E63	SUVbw mean
+M3-82D0ABD7	SUVbw peak (1 mL)
+M4-4B58AD13	Selected result values comparison
+M4-C8BFDF52	Cohort • eligible count
+M4-5031C03B	Cohort • maximum
+M4-D6658D90	Cohort • mean
+M4-7858290A	Cohort • median
+M4-9CB731B0	Cohort • micro
+M4-6C430886	Cohort • minimum
+M4-D39CA966	Cohort • sd
+M4-98711724	Dice
+M4-1F54A906	False negatives
+M4-12BD097A	False positives
+M4-F37D613A	HD95 (pooled surface points)
+M4-A2372E6E	Hausdorff distance (HD100)
+M4-787297BD	Intersection over union
+M4-59D3222F	Precision
+M4-34EED4C9	Recall
+M4-C54A1669	Surface Dice (voxel faces)
+M4-9AC4E1A5	True positives
+M5-60F4EEBB	Review saved calculation
+M5-B798B232	Close • Statistics Results Window
+M5-9ABC40C2	Export… • Statistics Palette
+M5-CA722270	Histograms
+M5-710624B8	Keep previous versions
+M5-398D6011	Provenance
+M5-E1188DE1	Recorded histogram selection
+M5-49E4465E	Statistics result decimal places
+M5-6B27E6ED	Statistics results and previous versions
+M5-71E4941C	Values
+M5-8E76CC79	Export statistics
+M5-6882B091	Recorded result details
+M5-2C701590	Rename statistics result
+M5-9DF92404	Statistics Results
+M5-6635C029	Statistics Results
+M5-EBC33848	Open saved results
+M5-5DEFFCB2	Copy the current results selection
+M5-59F74126	Export historical statistics?
+M5-9D03506F	Remove statistics results?
+M5-EEC5BCF2	Replace statistics export?
+M5-F8426707	Writing and validating the statistics export
+N1-AE03D7AE	Anatomical orientation marker
+N1-594FA1A3	Launch independent renderer
+N1-5FB08498	Mesh simplification
+N1-394C664A	Smooth display mesh • Light
+N1-12D97FC7	Smooth display mesh • Medium
+N1-5BA29D9F	Smooth display mesh • Off
+N1-514A0334	Smooth display mesh • Strong
+N1-8C413CC9	3D triangle reduction
+N1-30DA9E59	3D visible segments
+N1-79179B40	All surface opacity
+N1-6A9BBDC4	Animation
+N1-E7978C03	Close 3D
+N1-225CC6D2	Image preset
+N1-F5C1DD60	Open selected in 3D
+N1-8554C1D5	Open test scene
+N1-668394B0	Segment
+N1-C02BCBAB	Selected surface opacity
+N1-0E3B8990	Smoothing
+N1-3BBC3EA2	Source
+N1-4F2234ED	Save 3D screenshot
+N1-43B46914	Preparing immutable 3D snapshot
+N1-90B4EC80	surface decimation
+N1-F0306EB4	surface opacity
+N1-78746141	surface smoothing
+N2-7A6D232B	Reset crop
+N2-E404FEAB	Base orientation • Axial
+N2-D2F5D457	Base orientation • Coronal
+N2-F318F8E8	Base orientation • Sagittal
+N2-5A1FD18E	CT ray integration • Composite
+N2-099D2170	CT ray integration • MIP (maximum)
+N2-4E767CD6	CT ray integration • MinIP (minimum)
+N2-97556A6C	Cut face • Full image plane
+N2-272EC3C3	Cut face • Selected segments only
+N2-0C1518AE	Ray sample quality • Balanced
+N2-B078E51F	Ray sample quality • High
+N2-D627A82E	Ray sample quality • Interactive
+N2-1E5FF525	1000000.0
+N2-8F8732AB	3D base slice
+N2-32F0E243	Base plane
+N2-CE31F234	CT crop native X maximum
+N2-18C320BB	CT crop native X minimum
+N2-425FE9E4	CT crop native Y maximum
+N2-C4B60A0C	CT crop native Y minimum
+N2-5E0AAE34	CT crop native Z maximum
+N2-248065C2	CT crop native Z minimum
+N2-DB71DB27	CT mode
+N2-4F0E9074	CT preset
+N2-0529B6D1	CT quality
+N2-66FD1D1C	CT volume opacity
+N2-C5816C9F	Clip CT and surfaces
+N2-8CFF42F9	Crop CT volume only
+N2-CC821EC4	Cut face
+N2-14FA5CD3	Cut plane horizontal tilt
+N2-884A76D5	Cut plane vertical tilt
+N2-BA82D2EA	Flip side
+N2-C017088A	Level
+N2-093C8E85	Oblique cutaway
+N2-4518414C	Projection level
+N2-D0101481	Projection width
+N2-97789779	Reset CT crop
+N2-B7914FC9	Reset tilt / offset
+N2-62EA0E1A	Show CT volume
+N2-C38120F5	Show crop handles in 3D
+N2-572244E4	Show cut face
+N2-654D646C	Show plane handles in 3D
+N2-A15E3C87	Source
+N2-2F29C0B7	Width
+N2-FE654EDC	Adjust the cut plane directly in 3D
+N2-7A1E164A	Commit a changed crop box in the 3D scene
+N2-F33F3488	Bone volume
+N2-C9BE3608	Lung volume
+N2-8A8C4739	Soft tissue volume
+N2-032C8489	cap mode
+N2-A22DC40C	clip enabled
+N2-DB844952	crop bounds
+N2-559F7804	crop box visible
+N2-52536846	crop enabled
+N2-A5C8E168	cut handles
+N2-1CFEA4AD	cut index
+N2-1F594FD2	cut mode
+N2-4CAA2AEF	cut oblique
+N2-511B5C88	cut offset
+N2-D9CFA1CA	cut orientation
+N2-E5B3A6E7	cut tilt
+N2-CBBE330B	cut visible
+N2-B2D56D4F	keep positive
+N2-B182B3FD	projection center
+N2-E6AF477D	projection width
+N2-EC4F03DC	volume mode
+N2-E7E2B288	volume opacity
+N2-A4393321	volume preset
+N2-83BE6452	volume quality
+N2-BA2244F0	volume visible
+N2-C2BA7273	window center
+N2-9223F545	window width
+N3-B445795A	Heatmap resolution policy
+N3-871ADBBF	Memory-limited heatmap grid
+N3-9CB6648D	Fused image colormap • Grayscale
+N3-4A38AF03	Fused image colormap • Hot
+N3-CD4B9DB9	Fused image colormap • Inverse Gray
+N3-DD84F9B8	Fused image colormap • Rainbow
+N3-0C34C2EA	Heatmap color map • Grayscale
+N3-554DEAF4	Heatmap color map • Hot
+N3-D7DEF4C7	Heatmap color map • Inverse Gray
+N3-325DAA5E	Heatmap color map • Rainbow
+N3-684DE023	Heatmap resolution • Automatic
+N3-336CF51B	Heatmap resolution • Balanced resolution
+N3-F0251AED	Heatmap resolution • Low resolution
+N3-12AC7D5C	Heatmap resolution • Original resolution
+N3-2C9A118F	Map quantitative field • Surface
+N3-152E0694	Map quantitative field • Surface + Volume
+N3-15D21062	Map quantitative field • Volume
+N3-1AF00D35	Opacity curve • Custom
+N3-EAF04AD2	Opacity curve • Linear ramp
+N3-4BE2D260	Opacity curve • Uniform
+N3-C11030D0	Render mode • Composite
+N3-10108067	Render mode • MIP (fused image only)
+N3-D43089B5	3D fused-image opacity
+N3-CE8A7660	3D heatmap colormap
+N3-C2B1F825	3D heatmap volume opacity
+N3-3E72C3ED	Add • Opacity Curve Editor
+N3-642B6C37	Blend fused image on cut face
+N3-CD3E5FD4	Colormap
+N3-084D5FFA	Display
+N3-98ED251B	Fusion
+N3-507622F0	Heatmap
+N3-42517B37	Heatmap resolution
+N3-B65020DC	Maximum
+N3-90349624	Minimum
+N3-5FF471A1	Opacity curve
+N3-E86D85C5	Point opacity
+N3-D54EEA0C	Point value
+N3-D14A13EC	Remove • Opacity Curve Editor
+N3-A868CBF7	Render mode
+N3-7F8E86B6	Show fused volume
+N3-87372AB0	Show quantitative legend
+N3-E96976A9	Source
+N3-0FD3820C	Three DScene Controls • heatmap maximum
+N3-89AF2F26	Three DScene Controls • heatmap minimum
+N3-FDDE5672	Adjust the selected opacity node
+N3-FC6DFD83	Insert opacity point up to 12 total
+N3-B670A660	Remove a non-endpoint node
+N3-FB831064	heatmap colormap
+N3-005B76CD	heatmap curve
+N3-E68D6BE2	heatmap legend
+N3-31C42399	heatmap maximum
+N3-2483A60F	heatmap minimum
+N3-19951EE4	heatmap mode
+N3-F8E73A6F	heatmap opacity
+N3-7DC1840B	heatmap opacity points
+N3-C545DA0B	heatmap resolution
+N3-F72A36A5	pet colormap
+N3-524EA75D	pet maximum
+N3-9321410D	pet minimum
+N3-F5690873	pet mode
+N3-2DB16A05	pet opacity
+N3-2276E0D1	pet plane
+N3-455F687E	pet visible
+N4-3DE0D096	Full orbit export
+N4-34D7183A	Anatomical camera view • Anterior
+N4-8C0FB04D	Anatomical camera view • Inferior
+N4-07C79429	Anatomical camera view • Left
+N4-EAA75416	Anatomical camera view • Posterior
+N4-5B4F34B9	Anatomical camera view • Right
+N4-260A87D7	Anatomical camera view • Superior
+N4-05FD6914	Direction • Clockwise
+N4-9E06F678	Direction • Counterclockwise
+N4-4BAF40ED	MP4 resolution • 1080p
+N4-687F9C14	MP4 resolution • 720p
+N4-FE44D636	MP4 resolution • Current window
+N4-395EF8F1	3D camera view
+N4-16E2DE79	3D rotation speed
+N4-FA55CE5B	3D video duration
+N4-87C83B46	3D video frame rate
+N4-45233DB6	Direction
+N4-509AC9C3	Fit
+N4-B0EF49AC	Pick center in 3D
+N4-D55232D3	Reset to scene center
+N4-350DFC81	Resolution
+N4-3F3DA866	Save PNG
+N4-B0D1ECD9	Save rotation video
+N4-4E2E7A01	Start rotation
+N4-099CF0B3	Use cut-plane center
+N4-0C6A1293	Save 3D rotation video
+N4-6A9B922F	Save 3D video
+N4-7500AF09	Choose camera rotation centre
+N4-2760DCA2	Pan camera
+N4-21F6E908	Rotate scene with unarmed pick tool
+N4-AE364112	Rendering 3D rotation video
+O1-B64677ED	Path and source association
+O1-9E2BC784	Active workspace • Vascular
+O1-6432D11A	Influence Radius • Automatic
+O1-97FFB2B0	Influence Radius • Manual
+O1-25426A2A	Path Editing • Flexible
+O1-CF06C5B6	Path Editing • Precise
+O1-1142B3A1	Cancel drawing
+O1-277B5618	Control points (0)
+O1-8B609311	Delete path
+O1-99AC32DB	Delete selected point
+O1-126CA723	Draw Path
+O1-B429E810	Edit selected path
+O1-4F3F146F	Expand tools • Manual
+O1-7968E482	Expand tools • Pathline Generation
+O1-E2A398EE	Expand tools • Pathlines
+O1-047D575E	Expand tools • Views
+O1-8A45F0B1	Finish Path
+O1-A6AE05B2	Influence Radius
+O1-33DF4540	Influence radius millimeters
+O1-E0C1F6C2	Influence radius slider
+O1-DDE71562	Insert After Selected Point
+O1-EA84575A	New Path
+O1-42FA1279	Ordered control points
+O1-870DF682	Original polyline
+O1-EA6F3218	Path Editing
+O1-34997069	Redo vascular change
+O1-06E79264	Rename path
+O1-AF8C452A	Smooth Path
+O1-F8715E94	Undo vascular change
+O1-B8A53371	Vessel Paths
+O1-98BBBAB6	Rename vessel path
+O1-96176C3F	Add a path point in draw mode
+O1-3292A5EF	Move an anchor and affected neighbours
+O1-2CB0F40B	Rename selected vessel path
+O1-8ACB742B	Cancel path edit drag
+O1-4091E731	Delete vessel path
+O1-6C76566D	Path length
+O2-4A634CCC	Accept reviewed path
+O2-8C374522	CT tracking search limits
+O2-38F52EEB	Segmentation-guided tracking
+O2-11F2437E	Automatic pathline generation method • CT-based Semi-Automatic
+O2-4F22915D	Automatic pathline generation method • Segmentation-Guided
+O2-EFA56E3E	Extend from endpoint • First endpoint
+O2-09E33933	Extend from endpoint • Last endpoint
+O2-F054AF0A	Tracking workflow • Extend Path
+O2-7229FA09	Tracking workflow • New Path
+O2-C135DE19	Accept proposed path
+O2-E798EB9D	Add Guidance Point: Ctrl+Click an original image
+O2-0F4646B3	Automatic pathline generation method
+O2-27F16033	Cancel Tracking calculation; keep points
+O2-A1D25617	Cancel proposal and tracking session
+O2-4496F2BD	Delete selected guidance point
+O2-129A21EE	Expand tools • Advanced Tracking Settings
+O2-E68B5420	Expand tools • Semi-Automatic
+O2-B0288F07	Extend from endpoint
+O2-7AD7E58F	Generate Path
+O2-36C8C08C	Move selected tracking point: select a row, then Ctrl+Click
+O2-D531523E	Place End: Ctrl+Click an original image
+O2-41F2AE84	Place Start: Ctrl+Click an original image
+O2-A5CD57C1	Retry tracking with current points
+O2-C6EE5799	Tracking workflow
+O2-E91B238B	Place the active tracking guidance point
+O2-05680193	Cancel active guidance
+O2-631B74EA	Intensity tolerance
+O2-99482931	Search-region expansion
+O2-E6070636	Structural preference
+O3-38F51C74	CPR angle and display rotation
+O3-F82E3C4C	CPR slab thickness
+O3-B11360AE	Reconstruction field of view
+O3-CB45E895	Reformat path • Projected
+O3-785EC8A0	Reformat path • Straightened
+O3-4DBCC9BA	Reformat path • Stretched
+O3-95727736	Automatic slab thickness
+O3-A91AD2C3	CPR Mode
+O3-C92E53E4	CPR angle slider
+O3-0EB324F1	CPR slab compositing
+O3-8A79D911	CPR slab thickness
+O3-38BBF6BC	Change reconstruction • Decrease reconstruction FOV
+O3-9DB74626	Change reconstruction • Increase reconstruction FOV
+O3-074535E3	Change reconstruction • Reset reconstruction FOV to Automatic
+O3-BC86AD39	Change reconstruction • Restore Original View
+O3-71117D80	Change reconstruction • Show CPR
+O3-009F2629	Change saved section field of view • Automatic orthogonal FOV
+O3-0DA7FBFF	Change saved section field of view • Decrease orthogonal FOV
+O3-434057FA	Change saved section field of view • Increase orthogonal FOV
+O3-21CCFCA6	Exact total slab thickness
+O3-22F47DB5	Expand tools • Advanced rotation
+O3-F4C9F69A	Expand tools • Advanced slab settings
+O3-6B66AD66	Expand tools • CPR
+O3-DCEED46C	Expand tools • Orthogonal
+O3-FBC0135B	Marker color
+O3-C096C2B2	Pathline Generation
+O3-182B5B0E	Precise CPR angle
+O3-C0BD84E9	Reset CPR rotation
+O3-560A9ADF	Show Pathline
+O3-F2CF0E88	Show Pathline
+O3-529DF790	Show Pathline
+O3-783A8BF5	Rename orthogonal view
+O3-77345C5A	Change angle by 5° per step
+O3-EAA04772	Change reconstruction angle by 1° per step
+O3-7662B6C5	Move along the path
+O3-D378962D	Rename the saved section
+O3-8E297423	Reposition an orthogonal cross-section
+O3-934D2421	Cancel active section marker drag
+O4-5222EA09	Overlapping profile markers
+O4-91E95E08	Planar section connectivity
+O4-ECFC721F	Profile sampling stations
+O4-3DA6A0A0	Request a diameter profile
+O4-09ABB8A4	Diameter profile
+O4-1ADF2905	Navigate to a sampled position
+O4-6833CB03	Reposition selected saved section. Select the intended marker first when several overlap.
+O4-EB699685	Cancel profile marker drag
+O4-B869297A	Create orthogonal view
+O4-4D5710BB	Equivalent diameter
+O4-BBFED2F4	Section area
+O5-E0FF2E31	Orthogonal ROI conversion
+O5-3AC48357	Physical plane editing
+O5-4E5ED114	Review changed path association
+O5-7C502256	Apply reviewed ROI
+O5-322BD4F1	Cancel measurement gesture
+O5-283F9597	Close Magnetic contour for review
+O5-832D4C95	Delete measurement
+O5-3E598424	Edit selected geometry
+O5-B5A5C28D	Expand tools • Measurements
+O5-47A30AC7	Expand tools • Smart ROI Settings
+O5-3D129426	Measure in a supported vascular view • Diameter line
+O5-1CAA1074	Measure in a supported vascular view • Freehand ROI
+O5-6FD28F9C	Measure in a supported vascular view • Magnetic ROI
+O5-00A17540	Measure in a supported vascular view • Polygon ROI
+O5-EB49F19F	Measure in a supported vascular view • Smart ROI
+O5-1070250B	Redo annotation edit
+O5-086C270D	Rename measurement
+O5-9EEEB92F	Restore ROI guidance defaults
+O5-3C9D8BF3	Return to Current path plane
+O5-F1038388	Show measurement in selected cell
+O5-20EDF60D	Undo annotation edit
+O5-861CE437	Use Segmentation Contour
+O5-10B172E5	Rename measurement
+O5-794B063C	Commit the reviewed section contour at the selected location
+O5-F5769B1E	Rename selected annotation
+O5-BEDC4D4D	Cancel contour selection
+O5-07AE2482	Complete shared polygon
+O5-75DF65E7	Delete selected vascular measurement
+O5-8484688B	Disarm or cancel the current tool
+O5-E9051A05	Redo vascular measurement
+O5-ADCFA045	Remove vascular measurement vertex
+O5-B4DBBF45	Rename vascular measurement
+O5-8DF366EF	Undo vascular measurement
+O5-FD63A04D	Contour area
+O5-1AA249C1	Perimeter
+P1-9FE940B4	Resume a loaded lung triplet
+P1-07EB43F0	Active workspace • Lung Perfusion
+P1-6F9C40EB	Choose input volume • Background
+P1-D88026B6	Choose input volume • Fusion series
+P1-2525A968	Choose input volume • Overlay
+P1-67771FCE	Existing Fusion series
+P1-07F689D3	Expand lung tool section • Masking
+P1-4001B7EF	Expand lung tool section • Volume Selection
+P1-A27729C6	Load Volumes
+P1-AF65DABB	Mask Volumes
+P1-FB778273	Separate volumes
+P2-52BC7022	Defect class
+P2-86234AA4	Normal class
+P2-BEC1B2FE	Preview before generation
+P2-7098E426	Expand lung tool section • Segmentation
+P2-1D695903	Perfusion cutoff
+P2-C01BF4E3	Perfusion cutoff slider
+P2-95368404	Preview
+P2-F2E1B923	Segmentation generation
+P2-F1A9BC99	Threshold
+P2-E5BAD181	Generating perfusion segmentation
+P3-27A96F92	Refresh classified fraction
+P3-564CB0A6	Apply Package
+P3-B8E0174F	Delete Package
+P3-5303DD88	Delete Result
+P3-82953FBB	Edit… • Lung Results
+P3-B5825506	Expand lung tool section • Postprocessing
+P3-B82A131C	Expand lung tool section • Quick Perfusion Defect
+P3-29ED7579	New/Edit Package
+P3-9EDA86D9	Postprocessing package
+P3-304E5725	Segmentation Results
+P3-C9D99EF4	Delete Package
+P3-851D7C41	Delete Result
+P3-C6507123	Quick perfusion • defect count
+P3-6D1BF2F2	Quick perfusion • defect volume
+P3-43945432	Quick perfusion • normal count
+P3-175227C4	Quick perfusion • normal volume
+P3-2CC7FC68	Quick perfusion • percent
+Q1-B272FB27	Open a Batch project
+Q1-63021E32	Batch Workspace
+Q2-FB548305	Finalize and return
+Q2-0D565F1A	Filter by state • All states
+Q2-F09708E9	Filter by state • Finalized
+Q2-2A3C644B	Filter by state • Ready
+Q2-FD47D573	Filter by state • Saved
+Q2-7154C4E6	Filter by state • Unsaved
+Q2-E65D3226	Filter by type • All types
+Q2-8E8464DF	Filter by type • Fusion
+Q2-D55A2F3C	Filter by type • Fusion + segmentation
+Q2-9AF15C66	Filter by type • Image
+Q2-740D19EB	Filter by type • Image + segmentation
+Q2-22E5D50A	Filter by type • Segmentation only
+Q2-27B4C200	Primary reference: • Choose Base or Overlay…
+Q2-632A8193	Primary reference: • Native grid / no image
+Q2-CE2831AC	Type • Category
+Q2-4FA614AF	Type • Scalar
+Q2-2DA202E3	Type • Text
+Q2-843C0ED0	destination • Choose a segmentation or create a new one…
+Q2-6EC79167	destination • Create a new segmentation
+Q2-2069C54D	destination • Existing: …
+Q2-14CFF627	Add blank label
+Q2-5F527835	Add comment
+Q2-6BBD5649	Add current workspace
+Q2-AAFA1A1A	Add field
+Q2-228C5D76	Add files
+Q2-2D183F18	Add folder
+Q2-73849ED8	Add image + segmentation
+Q2-DCCF17BD	Add items
+Q2-3D8C30F5	Add ready
+Q2-93162FC7	Add selected cases
+Q2-4C3C3032	Advanced
+Q2-DE876D31	Apply safe automatic repairs
+Q2-51DAC853	Audit selected / all
+Q2-C2C29FA2	Batch Workspace
+Q2-70CE5062	Batch Workspace • Channel
+Q2-4877778C	Batch Workspace • Close
+Q2-68209E40	Batch Workspace • destination
+Q2-60589472	Batch Workspace • reference
+Q2-97DC14E1	Batch cases and scientific objects
+Q2-311B444E	Batch cases and status
+Q2-67EC2472	Cancel • Form
+Q2-52E0EF6B	Cancel • batch structure
+Q2-0335513A	Case Field Schema Dialog • Cancel
+Q2-0528C30B	Case Field Schema Dialog • Ok
+Q2-806A174E	Case name
+Q2-83F69F68	Category value
+Q2-54CA00C2	Change the selected Batch label • Delete label…
+Q2-C8C25CEE	Change the selected Batch label • Rename label…
+Q2-5193EF6C	Change the selected Batch label • Set label color…
+Q2-A7813454	Change the selected Batch label • Toggle label lock
+Q2-808BF503	Close Batch Session
+Q2-341B8B6D	Close • Batch Workspace
+Q2-48C80D12	Confirm case preview
+Q2-BF4C8806	Confirm proposal
+Q2-FC630FF6	Continue
+Q2-37ED9555	Continue editing
+Q2-01DC952F	Create a structural revision of the highlighted saved item • Add fusion image…
+Q2-6DEA96F0	Create a structural revision of the highlighted saved item • Add image…
+Q2-2E555A5B	Create a structural revision of the highlighted saved item • Add segmentation(s)…
+Q2-768E55E5	Create a structural revision of the highlighted saved item • Break fusion
+Q2-28369882	Create a structural revision of the highlighted saved item • Replace segmentation…
+Q2-6133B2AA	Create reference snapshot only
+Q2-2BBE899D	Define fields
+Q2-98D9413D	Delete selected
+Q2-4CBF5F51	Direct Case Dialog • Cancel
+Q2-C0BB0DA3	Direct Case Dialog • Include
+Q2-356C7B9A	Direct Case Dialog • Ok
+Q2-50063103	Discard edits / reload
+Q2-DF42BBE4	Edit selected
+Q2-C85F7803	Enter case value
+Q2-D6820CA4	Enter case value
+Q2-F713A71C	Export QC report
+Q2-1E58723F	Export current project
+Q2-186C5FDF	Export images and segmentations
+Q2-81744342	Field
+Q2-F8F58DB2	Filter by state
+Q2-7F9AC22E	Filter by type
+Q2-2AB5CA0B	Finalize
+Q2-AF9AEA83	Hide
+Q2-4DCE6B48	I checked the project coverage and completion requirements for every selected checkpoint
+Q2-C618F49D	I reviewed the listed sources and case names
+Q2-BC7AF0A2	Include
+Q2-660D34BA	Item actions
+Q2-D99B8E53	Labels
+Q2-CC319006	Logical sources
+Q2-6F989079	Mark Ready
+Q2-326D13F3	Mark Ready
+Q2-5BA7B818	Move down
+Q2-46CB8017	Move up
+Q2-77213033	New… • Batch Workspace
+Q2-7E836BBC	Next • Batch Actions
+Q2-E269B2DE	Notes / completeness
+Q2-6B7B23A3	Ok • batch structure
+Q2-88006F5D	Open reference snapshot
+Q2-ABF6EBF3	Open… • Batch Workspace
+Q2-8A8C1536	Package existing snapshot
+Q2-06D72E0B	Patient / group ID (recommended)
+Q2-22FACD72	Previous
+Q2-2E518076	Primary reference:
+Q2-B52B0EFD	Primary reference:
+Q2-0F9E5BE3	Project case field schema
+Q2-152950C0	Project details
+Q2-CA3A31DD	Proposed Batch items
+Q2-AD5511AA	Remove selected
+Q2-9376FDF3	Rename… • Batch Workspace
+Q2-BBFD246C	Resume
+Q2-F1A506A3	Return to Saved
+Q2-5F3AF5C0	Return to Saved
+Q2-CFFBB61C	Review geometry
+Q2-FA1A8940	Review history
+Q2-8007EC77	Save new revision
+Q2-BCF7BED5	Save order
+Q2-FE0D67F5	Save • Batch Actions
+Q2-73517AF8	Scalar case field filter
+Q2-33EAC086	Search Batch Workspace
+Q2-AF62C306	Select all filtered
+Q2-F49A7DFA	Select entire batch
+Q2-497519D4	Show geometry review queue only
+Q2-4978ADAE	Source role:
+Q2-3685FFFE	Start Review
+Q2-148C92CC	Suggest missing patient/group IDs
+Q2-65E0593C	Template reference image
+Q2-481D51A3	Type
+Q2-E32D51BB	Unset Text value (clear the field)
+Q2-D2E9F096	Add Items
+Q2-2D8022EC	Add image and segmentation cases
+Q2-44DC391D	Add image cases
+Q2-9DC0AE03	Add image cases or paired manifests
+Q2-56556D51	Add image folder
+Q2-F8C28616	Add image or segmentation files
+Q2-18D01777	Add image or segmentation folder
+Q2-BD20F86D	Advanced Batch tools
+Q2-8BAAFF3C	Batch Workspace
+Q2-7BA1EC75	Choose sources for
+Q2-99C9FA3C	Create Batch Workspace
+Q2-25604679	Define fields for selected cases
+Q2-756EEB90	Export current project
+Q2-8C2B70AD	Export geometry QC report
+Q2-225C5643	Import paired image + segmentation
+Q2-018524BD	Open Batch Workspace
+Q2-A9310897	Replace segmentation
+Q2-4C7401DC	Review case:
+Q2-8760820D	Review history
+Q2-3A3D98AA	Review paired case names
+Q2-10597920	Review segmentation primary references
+Q2-EE757BD3	Save imported Batch Workspace
+Q2-CD2F4E4D	Select fusion Base
+Q2-712ECCFE	Activate highlighted case or item
+Q2-BD2D6458	Apply automatic geometry repairs
+Q2-16C67F0B	Batch save failed
+Q2-21D308E5	Break fusion
+Q2-A0435711	Delete labels
+Q2-D9191B3E	Remove case
+Q2-46099599	Start Batch Review
+Q2-4EA6AFEF	Unsaved Batch Review edits
+Q2-7A7EFDBE	Upgrade and apply permissions?
+Q2-02097990	Adding independently validated items
+Q2-62DC80CF	Auditing saved image–segmentation geometry
+Q2-CD96AF1A	Checking image files and paired manifests
+Q2-2B472264	Copying saved project and original images
+Q2-648DAED5	Creating project
+Q2-2B483350	Creating repaired case checkpoints
+Q2-6171BF8E	Exporting saved cases and verifying native image/mask files
+Q2-6B156386	Preparing Overlay
+Q2-AD94045D	Preparing case:
+Q2-69F6326F	Preparing fusion draft
+Q2-5F438EE0	Preparing proposal preview
+Q2-731A5B3E	Preparing the saved case
+Q2-FFFAFF02	Re-auditing repaired checkpoints
+Q2-E6AD01B9	Reading authorized project
+Q2-7D8A6794	Reading primary-image patient/group suggestions
+Q2-193386C6	Reading project catalogue
+Q2-1CE8F290	Reading the selected case into a private draft
+Q2-2FD53E3F	Registering case and verifying original images
+Q2-DAE6E41E	Restoring the saved case revision
+Q2-DB08A77C	Retrying failed items only
+Q2-AC838CFA	Saving the case and verifying original images
+Q2-3CF027AE	Saving the reviewed structural revision
+Q2-5FE8A578	Scanning additional logical sources
+Q2-00DE80F8	Scanning logical sources
+Q2-D87FE466	Scanning logical sources
+Q2-5050159D	Validating and importing the paired case
+Q2-7D11D0A7	Validating paired image and segmentation
+Q2-BB72BBDC	Validating segmentation references and geometry
+Q2-82B02C6D	Validating the image against every segmentation
+Q2-589481C7	Verifying finalized cases and freezing snapshot
+Q2-A4E5117F	Verifying the saved case and original sources
+Q3-129C2CAD	Portable transfer
+Q3-3F01B632	Version a dataset
+Q3-C2BBD6A2	Receiving account for • Choose account…
+Q3-9F09E750	Receiving account for • Leave unassigned
+Q3-96361532	Add checked Batch content
+Q3-09E7A191	Clone version
+Q3-07F7593B	Close •
+Q3-397896DF	Close • Dataset Versions Dialog
+Q3-0A56620E	Create Dataset
+Q3-213F48FA	Dataset ID
+Q3-E3776BC1	Dataset Snapshot Dialog • Cancel
+Q3-9DF65926	Dataset Snapshot Dialog • Case
+Q3-E90B46EB	Dataset Snapshot Dialog • Ok
+Q3-B7B88353	Dataset Snapshot Dialog • role
+Q3-3CEF10B7	Dataset name
+Q3-068EEFD6	Dataset versions
+Q3-5BB9E123	Discard Draft
+Q3-69113328	I reviewed the selected content and target roles
+Q3-808D7201	Import portable project
+Q3-303458D0	Include case
+Q3-F2E1BC5C	Inspect version
+Q3-C39ABBDA	New Draft
+Q3-D69D7B2E	Open Dataset
+Q3-8C0C8C17	Portable
+Q3-9EE63BC0	Portable Project Users Dialog • Cancel
+Q3-4A78F629	Portable Project Users Dialog • Exported user
+Q3-EF191D1A	Portable Project Users Dialog • Ok
+Q3-B985E3B4	Publish Draft
+Q3-8ABE684E	Receiving account for
+Q3-7B9A6437	Remove selected Draft cases
+Q3-D03AD6FA	Remove version
+Q3-DD257D87	Use matches
+Q3-CF3D4B1C	batch datasets • tree
+Q3-C1ABA7FD	Choose a verified dataset snapshot
+Q3-19CF253C	Choose parent folder for the portable dataset
+Q3-8422B283	Create Dataset
+Q3-4F6D86D3	Create Dataset
+Q3-A398FE13	Create immutable dataset snapshot
+Q3-2AE698B1	Create immutable dataset snapshot
+Q3-A6320AE2	Dataset content and provenance
+Q3-7D792D9B	Dataset versions
+Q3-C0EA69C6	Import PiriView Portable Batch Project (*.piribatchproject)
+Q3-D9F87C81	Import project
+Q3-6112CEF7	Open PiriView Dataset
+Q3-9CFCBF91	Open legacy reference Dataset
+Q3-D95F9FB3	Discard Dataset Draft
+Q3-4DA90039	Export portable Batch project
+Q3-DE62CD43	Import portable Batch project
+Q3-054D2AF9	Publish Dataset
+Q3-3295066A	Remove Dataset version
+Q3-65E9F55D	Unsaved case
+Q3-F5799581	Copying and verifying the portable dataset
+Q3-CF0E1356	Validating and importing portable project
+Q3-CC5EF67A	Validating portable project
+Q3-65F1464F	Verifying Dataset
+Q3-413E2901	Verifying and updating Dataset
+Q3-BCB4EE99	Verifying portable Dataset
+Q4-F403FE97	Gather a return
+Q4-AE0EAB9A	Return selected work
+Q4-AFA2C870	Assign a registered account role • Administrator
+Q4-12485008	Assign a registered account role • Reviewer
+Q4-3CD5BD2D	Handout role for • Editable assignment
+Q4-B9C250AF	Handout role for • Not included
+Q4-C193A11A	Handout role for • Reference only
+Q4-A0367AA7	Include or skip returned case • Include case
+Q4-7B43304B	Include or skip returned case • Skip case
+Q4-0A67DD0F	choice • Keep current value
+Q4-FA97067A	choice • Resolve conflict…
+Q4-22F1D05C	choice • Skip
+Q4-0858D83B	choice • Use reviewer value
+Q4-50AA54CA	choices • Gather new
+Q4-FF9FA539	choices • Keep both
+Q4-C0B026D3	choices • Skip
+Q4-0BB7FEEC	choices • Update existing
+Q4-BD40C097	Add by email or username
+Q4-39A76D99	Add pending Reviewer
+Q4-3100C2F3	Assign selected cases
+Q4-D16DA7A1	Assigned cases
+Q4-7CE93ABC	Assignment Management Window • Close
+Q4-E4669B8E	Assignment Workspace Dialog • Cancel
+Q4-73A93D4A	Assignment Workspace Dialog • Save
+Q4-8272313D	Assignment case list
+Q4-1C161178	Assignment field
+Q4-6CF274C0	Assignment recipients
+Q4-384B9A26	Assignments
+Q4-D1603353	Cancel update
+Q4-EA22278C	Cancel •
+Q4-8473DC4F	Cancel • Assignment Workspace Dialog
+Q4-8E13CB71	Case Assignment Dialog • Cancel
+Q4-C9A4EF19	Case Assignment Dialog • Save
+Q4-7243057F	Case Assignment Dialog • choice
+Q4-E6652F5C	Cases for assignment
+Q4-D86A5266	Clear all
+Q4-449E3B19	Clear all segmentations
+Q4-BE509E2F	Close Assignment Workspace
+Q4-3C98F6EA	Create handout
+Q4-A7F1A3B2	Create/Update handout
+Q4-BC182604	Email
+Q4-4B7FCD78	Filter by assignee
+Q4-7EA91EE3	Gather selected
+Q4-103D6091	Handout Options Dialog • Cancel
+Q4-00C874A3	Handout Options Dialog • Ok
+Q4-0FE15BEC	Handout role for
+Q4-A127C087	Import returned assignment
+Q4-C7913323	Include or skip returned case
+Q4-4D55D151	Keep current assignment version
+Q4-55136C14	Manage verified team
+Q4-31360E71	Mark Ready
+Q4-C9F6B3DE	Mark Ready
+Q4-417C0FBA	Name
+Q4-B06CF955	Next • Assignment Palette
+Q4-9CCE9778	Open Assignment
+Q4-FE62250D	Open newer handout
+Q4-7F5682D1	Pending Recipient Dialog • Cancel
+Q4-8B5E0BBF	Pending Recipient Dialog • Save
+Q4-56A76FA5	Prepare Return
+Q4-46D0DC7D	Prepare return
+Q4-A93A7F85	Previous
+Q4-AA87FC6D	Proceed without missing segmentations for these cases
+Q4-6215DC3D	Project Team Dialog • Cancel
+Q4-B7B82EB6	Project Team Dialog • Invitation awaiting acceptance
+Q4-8885D6E0	Project Team Dialog • PiriView account
+Q4-73866024	Project Team Dialog • Save
+Q4-B754B1A9	Project Team Dialog • choice
+Q4-4E3DECE9	Published Dataset versions and editable Draft membership
+Q4-0F8CB330	Refresh accounts
+Q4-DA100BC1	Remove case and Reviewer work
+Q4-34C6D9FB	Remove missing cases
+Q4-1B1EAF60	Remove pending
+Q4-380C905A	Remove recipient
+Q4-CE487D70	Remove selected member
+Q4-E6DE5FA6	Replace image and delete reviewer work
+Q4-DDFFAFB7	Return Selection Dialog • Cancel
+Q4-046368BD	Return Selection Dialog • Ok
+Q4-C04D57DB	Return to Assignment Workspace
+Q4-03415C78	Returned Assignment Dialog • Cancel
+Q4-211022D9	Returned Assignment Dialog • Ok
+Q4-30A51237	Returned Assignment Dialog • choice
+Q4-B2288577	Returned Assignment Dialog • choices
+Q4-DD11D489	Returned segmentation selections
+Q4-7208BB66	Save • Assignment Palette
+Q4-427A5A4F	Select all Ready
+Q4-EB820138	Select all segmentations
+Q4-F7F585C9	Unassign selected cases
+Q4-08081CB6	Unset
+Q4-6A5271F2	Unset Text value
+Q4-364FF318	Add a PiriView account
+Q4-45825492	Add pending Reviewer
+Q4-E0973779	Assign … selected case(s)
+Q4-1B8678CD	Assignment Management
+Q4-61773F27	Create Assignment handout
+Q4-7689B24A	Create full Assignment handout
+Q4-A89C4D84	Import returned assignment
+Q4-584C1EB3	Open Assignment
+Q4-23DBA921	Open newer full handout
+Q4-CD059F88	Pending Reviewer name
+Q4-46D6C84D	Prepare Assignment return
+Q4-5B2E6063	Project team
+Q4-62295DDD	Registered team role
+Q4-1696A1A2	Review returned assignment
+Q4-451FE459	Reviewer case fields
+Q4-A6585381	Reviewer comment
+Q4-7EE1A32C	Save compact Assignment return
+Q4-A58D5A42	Open the authorized assigned case
+Q4-4AC052CF	Add pending invitation?
+Q4-7245B2E9	Discard active working copy?
+Q4-FC329CEA	Open Assignment Workspace
+Q4-85A3D033	Remove pending invitation?
+Q4-DBF5DB9C	Remove project member?
+Q4-325DF8FC	Unsaved assignment work
+Q4-F99042F0	Checking invited accounts
+Q4-ADCB7571	Creating and verifying full Assignment handout
+Q4-2E2F359E	Gathering returned Reviewer work
+Q4-76E21FE5	Looking up the exact account
+Q4-8F925DA8	Opening Assignment handout
+Q4-1C8CF47D	Preparing compact Reviewer return
+Q4-5E97DC59	Restoring assigned source images
+Q4-2383C52D	Saving reviewer-owned case
+Q4-E9E58067	Validating Assignment handout
+Q4-CAF68A8C	Validating Reviewer return against Batch sources
+Q4-E5828411	Validating returned Assignment
+Q5-22F70865	Batch prediction
+Q5-FBEFEEE8	Analysis type • Quantitative statistics
+Q5-F3C9229A	Analysis type • Segmentation comparison
+Q5-8CF4F03F	Execution device • CPU
+Q5-D3A1C9E2	Execution device • CUDA device …
+Q5-C136CFB8	Organisation • One combined file
+Q5-7F2CAB20	Organisation • Separate file per case in a NEW folder
+Q5-F12461DB	Orientation • Axial · native mask planes
+Q5-4C06ED48	Orientation • Coronal · native mask rows
+Q5-B29915BD	Orientation • Sagittal · native mask columns
+Q5-149D4498	Scope • Slice range + per-slice table
+Q5-D921096A	Scope • Specified native slice
+Q5-281DA1A7	Scope • Whole volume
+Q5-9E657341	AI inference
+Q5-73D5AC3A	Accept all reviewed outputs as new predictions
+Q5-19DE8962	Add label pair
+Q5-96953EC5	All metrics calculated in the saved run
+Q5-729A8FE5	Also calculate pooled / micro overlap (macro is always retained)
+Q5-B6864EEC	Analysis type
+Q5-C7DBD79E	Batch Export Options • metrics
+Q5-C823AFD5	Batch Inference Dialog • Case
+Q5-931F127F	Batch Inference Dialog • history
+Q5-598FA842	Batch Inference Dialog • stats output
+Q5-6959F261	Batch Output Review • output
+Q5-3C0853C1	Batch Statistics Dialog • Case
+Q5-73046D4B	Batch Statistics Dialog • Case
+Q5-39CD203A	Batch Statistics Dialog • Case
+Q5-2E0CAE89	Batch Statistics Dialog • Group
+Q5-CB8DAB0C	Batch Statistics Dialog • jobs
+Q5-E3AC7087	CT input → case channel
+Q5-508E5D24	CT/PET and histograms
+Q5-16F2B33D	Calculated at (UTC)
+Q5-7F626F55	Calculation
+Q5-602FA426	Calculation Options Dialog • Cancel
+Q5-189ECF5A	Calculation Options Dialog • Ok
+Q5-41A0A1B2	Case
+Q5-59EC5BAF	Cases
+Q5-1A5F38DD	Check all labels
+Q5-3FE1E2AC	Clear labels
+Q5-9651DC72	Close • Batch Statistics Dialog
+Q5-A58909F6	Cohort summary
+Q5-ECD9DFDE	Comparison Mapping Dialog • Cancel
+Q5-7F972666	Comparison Mapping Dialog • Ok
+Q5-7348137D	Comparison Mapping Dialog • Reference label
+Q5-C31BE940	Comparison Mapping Dialog • selector
+Q5-A5075BB6	Exact group name used across cases. Different groups stay separate. Blank uses the exact Ref
+Q5-02F6C725	Execution device
+Q5-08BDB513	Export run
+Q5-2879FD5F	Export • Batch Statistics Dialog
+Q5-4A10D09E	First slice (1-based)
+Q5-C0CD40F5	Format
+Q5-2EFFA33F	I acknowledge any declared scientific warning and experimental use
+Q5-DB1C9066	I inspected this output, its source association and coverage
+Q5-EB074AFC	I reviewed the selected cases: the mapped original channel is CT/HU in each case
+Q5-C8F03505	I trust these exact reviewed model files and this runtime (not a security sandbox)
+Q5-EB7FFF13	Include recorded case, patient/group, image, segmentation and label names
+Q5-0D8F09A3	Label name
+Q5-331948FB	Last slice (inclusive)
+Q5-F7CE8A8D	Map labels
+Q5-61B2D8E0	Metrics
+Q5-196B4F7D	Model / workflow
+Q5-A6AA6A2A	Optional tolerance override for this label pair. Use run tolerance inherits the run-level va
+Q5-2610D440	Organisation
+Q5-286A4C7A	Orientation
+Q5-240D9990	Original axial preview slice
+Q5-666F8F60	Patient / group
+Q5-E619723F	Per-case comparison
+Q5-42961F5F	Recorded histogram bins
+Q5-1C5F3F61	Remove • Comparison Mapping Dialog
+Q5-5B014A37	Reported metrics
+Q5-9C6E0A60	Resume / retry
+Q5-9533071E	Run selected cases
+Q5-CBB36EDF	Run selected cases
+Q5-26BD3C8B	Run selected cases
+Q5-B1A7BE2F	Saved cases
+Q5-6C5E1D70	Scope
+Q5-211005E3	Segmentation name
+Q5-C3737B94	Series name
+Q5-9A859524	Source channel roles (ordered)
+Q5-95CBB066	Statistics
+Q5-FDBF81EC	Statistics
+Q5-0A505668	Statistics on accepted predictions
+Q5-919A07B3	Statistics preset
+Q5-6CCF67A4	Surface Dice tolerance for this run
+Q5-F9759B59	Use palette settings
+Q5-60A33619	Use saved case tree
+Q5-3F4AD94B	Use saved run settings
+Q5-01BDAFAA	Use source-specific metric defaults
+Q5-49897825	Batch Workspace · AI inference
+Q5-4C6D6473	Batch Workspace · Statistics
+Q5-63B83238	Batch calculation · metrics and CT/PET options
+Q5-7193B231	Export batch statistics
+Q5-6CF2C417	Export saved comparison
+Q5-A3C7FC34	Map comparison labels
+Q5-2C158BD4	New folder for per-case statistics
+Q5-32A8A467	Open … preset
+Q5-868EBB2F	Review predictions ·
+Q5-BFED2C5B	Save … preset
+Q5-E419F841	Reorder selected roles. Source ranges follow the first two checked roles.
+Q5-8DDED873	Reject predictions
+Q5-81771E04	Replace export?
+Q5-469E89CE	Replace preset?
+Q5-1DA76EF1	Resume saved inference
+Q5-B69D2130	Appending reviewed prediction checkpoint
+Q5-0D070344	Calculating saved cases
+Q5-CEA0BE50	Checking saved comparison inputs
+Q5-018DEAFC	Exporting exact saved statistics
+Q5-DC574161	Exporting saved comparison
+Q5-091952D7	Reading saved metric choices
+Q5-3A626278	Reviewing exact model/workflow artifacts
+Q5-AA0040D4	Validating pinned cases
+Q5-06E22E1A	Validating saved predictions and original source
+R1-D495999C	Install a managed engine
+R1-FBABF523	Register a trusted environment
+R1-118E6D9B	Select installation variant • CPU (works without NVIDIA)
+R1-7C2BA353	Select installation variant • CUDA 12.8 (NVIDIA)
+R1-B3B9FC35	AI Engines
+R1-287A1DAF	AIEngines Dialog • Engine
+R1-32DF8EF3	Add existing installation
+R1-B9AB9773	Advanced
+R1-04726178	Browse… • AIEngines Dialog
+R1-C1AB37C8	Browse… • AIRuntime Dialog
+R1-A811FC4A	Check AI setup
+R1-0574943F	Close • AIEngines Dialog
+R1-33B9854B	Close • AIRuntime Dialog
+R1-C94BFFBD	Configure
+R1-8C2B3C72	Custom managed engine installation directory
+R1-2E65F97C	Details • AIEngines Dialog
+R1-54EA1939	External Python interpreter path
+R1-C1758F4F	I trust this interpreter and its installed frameworks. Process ownership is not a security s
+R1-E022603A	Install
+R1-6602EAC1	Package variant
+R1-A86009AB	Qualify CPU runtime
+R1-B75BF67B	Remove / Unregister
+R1-A3BAEC75	Show technical details
+R1-49D62D47	AI Engines
+R1-5FBB918A	AI setup check
+R1-94707B71	Choose empty managed installation directory
+R1-C466F523	Select Python interpreter
+R1-3797F45F	Select existing Python engine environment
+R1-94BF6628	Remove AI engine
+R1-764E0B69	Installing engine
+R1-7F13B44D	Registering the selected engine
+R1-1F8EB6CB	Removing engine registration
+R1-AA9CAE48	Validating existing engine
+R2-F1DCFCB1	Check selected engine
+R2-FC10959E	Diagnose / Test
+R2-FE456655	Register existing installation
+S1-9FFD2D11	Define training task
+S1-47391507	Input and target verification
+S1-2841D5BA	Choose an eligible variable role • Group
+S1-EB99A556	Choose an eligible variable role • Ignore
+S1-DB45482C	Choose an eligible variable role • Input
+S1-117E6F9B	Choose an eligible variable role • Report only
+S1-66220C30	Choose an eligible variable role • Stratify
+S1-7E363F1D	Choose an eligible variable role • Target
+S1-5CF45A99	AI Engines
+S1-2987087B	AI Experiment
+S1-04467A34	Apply task and generate partition
+S1-554FE0D9	Augmentation tab
+S1-8ECBF966	Clone experiment
+S1-495496B2	Dataset View • Case
+S1-7B42DD7C	Dataset View • Experiment
+S1-C4FBDFCB	Dataset tab
+S1-9ACC1B3F	Delete experiment
+S1-D1C4DDAB	Details • Dataset View
+S1-E5B44362	Details • Experiments View
+S1-EFE2F19A	Discovered experiment inputs and targets
+S1-152ACF16	Experiments tab
+S1-D70CA0A7	Models tab
+S1-63254ABA	New experiment
+S1-59FEAD99	Open dataset
+S1-B793FDF4	Rename experiment
+S1-D2FF0815	Results tab
+S1-5CC97E34	Role
+S1-643EC2A7	Run tab
+S1-5319D62D	Save experiments
+S1-DEF4B5BE	Verify dataset
+S1-31ABF518	AI Experiment
+S1-E59AD2D5	Open portable Dataset
+S1-EDEC59E6	Active AI job
+S1-00A5B4CC	Checking selected inputs, targets and partitions
+S1-B37CF306	Confirming AI process-tree termination
+S1-23AD781A	Stopping AI job before deletion
+S1-F017E66C	Verifying Dataset
+S1-4C08A33D	Verifying Dataset
+S2-30E33CB9	Partition independence
+S2-5A640200	Reprocess invalidated inputs
+S2-EA7C9896	Normalization • None
+S2-43410CC6	Normalization • Z-score normalization
+S2-04ED7D2F	Partition method • Automatic K-fold cross-validation
+S2-55A79F90	Partition method • Custom / Manual
+S2-6040E2D2	Partition method • Custom / Manual
+S2-243352F8	Partition method • K-fold cross-validation
+S2-1191A03C	Partition method • Single Training/Validation split
+S2-E0298D8C	Partition method • Single Training/Validation split
+S2-5C0FC1BB	Advanced
+S2-6DEFE973	Advanced
+S2-DD730A06	Cancel • Preprocessing View
+S2-F438A5E6	Close • Partition Dialog
+S2-F86A9598	Details • Preprocessing View
+S2-42D74ED0	Edit assignments
+S2-666723F6	Edit inputs and validation
+S2-AF8348AC	Fold 0 tab
+S2-2C89DA52	Fold 1 tab
+S2-EB22657A	Generate automatically
+S2-8184E9BB	Grouping (patient identity always protected)
+S2-74BA6E0D	K / custom partition count
+S2-DCDB7CB8	K / custom partition count
+S2-7BCF8C53	Normalization
+S2-CA639018	Partition Definition
+S2-8E81E0ED	Partition Dialog • Case
+S2-361EE15F	Partition method
+S2-D7F4E477	Partition method
+S2-795E1389	Partition seed
+S2-9E7E6E29	Partition seed
+S2-84284023	Preprocessing tab
+S2-32067E6E	Reprocess
+S2-FBE04DC3	Run preprocessing
+S2-5775DB79	Save partition
+S2-DFC54795	Single-split validation fraction
+S2-3D808942	Stratification
+S2-423C5C90	Validation fraction (single/custom)
+S2-A4B3A538	Partition Definition
+S2-2CBE35B4	Convert to Custom / Manual?
+S2-2747E7FE	Delete experiment
+S2-0171CDD2	Generate partition
+S2-59883EE0	Checking partition
+S3-AA2E01B5	Configuration eligibility
+S3-FE5D14E9	Reset after changing plan
+S3-A4E9EC07	Selected-slice supervision
+S3-8B041CF4	Validate slice metadata
+S3-618F9485	2D data representation • Selected slices from case fields
+S3-86B0A1E8	2D data representation • Whole volume — slice-wise
+S3-0879A6DF	Available compute device • Automatic (recommended)
+S3-644F6EA3	Available compute device • CPU
+S3-FB4CCB5B	Available compute device • CUDA
+S3-B455C345	nnU-Net 2D
+S3-E2FBE006	nnU-Net 3D Full Resolution
+S3-EBB9A8C8	nnU-Net 3D Low Resolution
+S3-E43CC875	2D data representation
+S3-0946E0FA	Advanced
+S3-D1F65FE0	Advanced
+S3-C5F46522	Batch size
+S3-81AF7030	CUDA device
+S3-FAEF140D	Choose new
+S3-6A3D2EBC	Compute device
+S3-DAB2BCA6	Configuration ID
+S3-0E21397A	Discover configurations
+S3-001E5360	Epochs
+S3-9FDAE4F7	Model configuration
+S3-63D9FF7C	Open AI Engines
+S3-55651D00	Output directory
+S3-524F5C73	Plans identifier
+S3-7C059403	Save settings
+S3-42836929	Selected slice
+S3-B1B2EA5C	Trainer class
+S3-ADD8391C	Training Setup tab
+S3-AD38098E	Training seed
+S3-19BFEF52	nnU-Net dataset number
+S3-FA794ACC	Choose a new TRAIN output directory
+S3-160DEE62	Unsaved training settings
+S4-2AE46CC5	Load a recipe draft
+S4-32C1FD10	Mode • Custom recipe
+S4-445A6B75	Mode • Engine default
+S4-4878EB50	Mode • None
+S4-0A7688FE	Seed policy • Automatic / recommended
+S4-24BDE6EC	Seed policy • Explicit seed
+S4-CD1E92D4	Supported augmentation operation • Geometric · Rotation
+S4-4FAD013F	Supported augmentation operation • Geometric · Scaling
+S4-BCD1C74A	Supported augmentation operation • Intensity · Brightness adjustment
+S4-EDD57524	Supported augmentation operation • Intensity · Contrast adjustment
+S4-F8415967	Supported augmentation operation • Intensity · Gamma adjustment
+S4-917D6DA9	Supported augmentation operation • Intensity · Gaussian blur
+S4-EEAB98D9	Supported augmentation operation • Intensity · Gaussian noise
+S4-35A2CBAD	Supported augmentation operation • Intensity · Low-resolution simulation
+S4-65DE2B14	Augmentation View • Operation / ordered recipe
+S4-D2FDD3BC	Augmentation View • range high
+S4-6BE5A905	Augmentation View • range low
+S4-6DE36363	Configure
+S4-5228360B	Delete user preset
+S4-8D197963	Details • Augmentation View
+S4-C5384782	Duplicate preset
+S4-49AE5655	Enabled
+S4-F0A3442C	Explicit seed
+S4-5DA6BA7F	Load preset
+S4-F5AEDB98	Mode
+S4-3C80B8A7	Probability
+S4-8F24A8DD	Recipe / preset
+S4-37C28AEE	Recipe name
+S4-FE84C01F	Rename preset
+S4-8F085623	Reset operation defaults
+S4-69DD00E6	Revert settings
+S4-4DAAB871	Save as preset
+S4-A92F4D1C	Save settings
+S4-66E6FDD6	Seed policy
+S4-11EE792F	Supported augmentation operation
+S4-2139CF71	New training configuration
+S4-24EC55F3	Unsaved augmentation
+S4-537356AA	Brightness adjustment • Multiplier
+S4-2DE4A365	Brightness adjustment • Probability
+S4-C3AA45B1	Contrast adjustment • Factor
+S4-841B71E2	Contrast adjustment • Probability
+S4-12588908	Gamma adjustment • Gamma
+S4-D0AF566C	Gamma adjustment • Probability
+S4-4647450A	Gaussian blur • Probability
+S4-3705C1B5	Gaussian blur • Sigma
+S4-4C833E61	Gaussian noise • Probability
+S4-00299D7F	Gaussian noise • Standard deviation
+S4-1EE72C83	Low-resolution simulation • Probability
+S4-BA81F673	Low-resolution simulation • Scale
+S4-F4898FF5	Rotation • Degrees
+S4-F0DC956C	Rotation • Probability
+S4-1C5C1FE7	Scaling • Factor
+S4-21D87E03	Scaling • Probability
+S5-4BA3D008	Fold action eligibility
+S5-6B2417E1	Fold execution selection • All folds
+S5-825621D1	Fold execution selection • Pending folds
+S5-7B1C7717	Fold execution selection • Selected folds
+S5-62AB570D	Auto-scroll
+S5-73B2469D	Cancel current fold and stop queue
+S5-00BA6AB5	Copy visible log
+S5-D2E1E192	Details • Run View
+S5-8AD57F39	Fold execution selection
+S5-8C81FBA2	Follow active fold
+S5-D7A58764	Pause log updates
+S5-821750D4	Restart / retry selected fold
+S5-8D545113	Resume selected fold
+S5-936C445B	Run View • Train
+S5-C5873D1A	Save and start
+S5-D3C2B2B2	Save full log
+S5-7F16B948	Start training
+S5-C94AB679	Stop queue after current fold
+S5-B0A04029	Save full TRAIN log
+S5-BE15E3A2	Restart fold
+S6-2ABC4176	Portable model versus registration
+S6-089E6C63	Validation and model handoff
+S6-940D62BE	AI Models
+S6-DC94B9AF	Add to AI Models
+S6-780A139B	Complete registry
+S6-042C5D30	Configure
+S6-512DDAC2	Configure postprocessing
+S6-F5161460	Deploy folds
+S6-27913756	Deployment
+S6-4F438532	Details • Model Candidate View
+S6-D9E23F00	Details • Results View
+S6-CF4BC02D	Evaluate postprocessing
+S6-803A8E07	Experiment fold validation results
+S6-791DC153	Raw versus postprocessed validation metrics
+S6-0C4BA785	Save Model
+S6-FBBA98B6	View fold log
+S6-127CF812	Save Model
+S6-1302D6B3	Case Dice
+S6-E071EDF8	Case IoU
+S6-916ECEAB	Engine Dice
+S6-EEB949BE	Engine IoU
+S6-ED60AA2A	Fold Dice
+S6-408DB380	Fold IoU
+S6-3C8B58C6	Comparing raw and postprocessed native validation predictions
+S6-33CB9B62	Registering verified model artifacts
+S6-93F8CB6D	Saving verified model artifacts
+T1-D6CABE28	Fold ensemble readiness
+T1-2A0F82FA	Verify installed model artifacts
+T1-B9235321	AI model state filter • All states
+T1-2C680E94	AI model state filter • Drafts
+T1-6CC25B6B	AI model state filter • Enabled
+T1-19483D57	AI model state filter • Needs attention
+T1-9D20B992	AI model version filter • All versions
+T1-43431B59	AI model version filter • All versions
+T1-B834975B	AI model version filter • v…
+T1-BEFD75F1	AI model version filter • v…
+T1-C163C0F5	Model test device • CPU
+T1-FE9E1CB8	Model test device • NVIDIA GPU … (CUDA; availability checked when testing)
+T1-E093E777	AI Models
+T1-83B272F7	AI Segmentation
+T1-BA2CD27D	AI model state filter
+T1-3D918AEB	AI model version filter
+T1-1CACDCE0	AI model version filter
+T1-446D9094	AIModel Palette • Close
+T1-689C1E57	Add to AI Models
+T1-F6262F1D	Advanced / Model tools
+T1-84857357	Artifact source folder
+T1-E7461618	Authors (comma-separated)
+T1-3D46C5BD	Browse… • Model Package Builder Dialog
+T1-290D4EA9	Cancel test
+T1-B63DD18C	Cancel • ai models
+T1-98234625	Check model preparation
+T1-C3B96DDE	Close • AIModel Manager Dialog
+T1-0A40B1E6	Close • AIModel Qualification Dialog
+T1-FB4C9605	Complete registry
+T1-2A571578	Contact / corresponding author
+T1-D348863C	Continue to Complete registry
+T1-15DE1367	Description
+T1-1AA76E58	Details • External Registry Dialog
+T1-1DE76259	Disable
+T1-0CF9C346	Exclusion criteria
+T1-F5332ED4	External Model Dialog • Cancel
+T1-475A5B74	External Model Dialog • Ok
+T1-CFA15847	External Registry Dialog • Cancel
+T1-FC5BFFC1	Filter AI models
+T1-DB4EBCE7	Fingerprint declared files
+T1-0AB82BCD	I reviewed the exported metadata/artifacts for privacy and permission to export
+T1-68833A4E	I trust these exact model files and their source. Loading a checkpoint can execute code; pro
+T1-A61ECC4C	Import folder
+T1-1538AEE3	Imported AI model packages
+T1-E943E4CB	Imported AI models
+T1-ADAC6E87	Included
+T1-2AE5D33F	Included • Artifacts / checksums
+T1-2F1F1771	Included • Authors / ownership
+T1-3D19EDC3	Included • Dataset provenance
+T1-BB50C2DE	Included • Deployment
+T1-7985247D	Included • Engine / backend
+T1-3D81A1D1	Included • Identity
+T1-CCEDDFB2	Included • Intended use
+T1-3F7669D5	Included • License / source
+T1-23F5FD75	Included • Postprocessing
+T1-23E69063	Included • Preprocessing
+T1-9C71ADE0	Included • Software / reproducibility
+T1-138EC320	Included • Task and typed I/O
+T1-48D8BBAF	Included • Training
+T1-93AEC556	Included • Training population
+T1-66164AE9	Included • Validation
+T1-94D29E6E	Inclusion / exclusion
+T1-EE03B938	Inclusion criteria
+T1-C00E63D0	Institution
+T1-625207C1	Intended setting / context
+T1-9D79AEB0	Intended use
+T1-882BF9EB	Intended-use population
+T1-4CC36782	Known limitations
+T1-88DBEFB0	License
+T1-EA5C5D97	Manage
+T1-16AA51D6	Model card
+T1-9141D347	Model name
+T1-CF4B3E80	Model stage to test
+T1-AEF8A96D	Model test device
+T1-37AA52DB	Notes
+T1-BDB3D125	Ok • ai models
+T1-5FF4BDE6	Population actually represented in the training dataset
+T1-362230C6	Predict an original CT volume or explicitly selected 2D slice; inspect a temporary result wi
+T1-0BE4C570	Raw registry data
+T1-96C9F12E	Raw registry data
+T1-8C6D21F0	Raw registry data tab
+T1-A7CCB381	Recover imported settings
+T1-B9327E67	Registry
+T1-7FFD1BEE	Remove… • AIModel Manager Dialog
+T1-1724C03E	Review model files
+T1-ABA6BB57	Save draft and close
+T1-B5D12D02	Save model JSON
+T1-049D0107	Schema-2 technical components, lineage and unresolved fields
+T1-3C1E774C	Search imported AI models
+T1-596A7234	Set as profile default
+T1-6DD6B51F	Set default
+T1-39D517EC	Source / DOI / URL
+T1-493E598C	Technical Details
+T1-A75AD71B	Technical Details
+T1-96E54356	Technical Details tab
+T1-309F4088	Technical declarations (JSON)
+T1-EA265416	Test model loading
+T1-2FC6A5EB	Test model loading…
+T1-24E5C203	Trainer and configuration folder
+T1-BD240AAD	Training population
+T1-802F7453	Validated model.json
+T1-54FB7FB0	Verify
+T1-2A9E66F5	Version
+T1-FFA959FA	Yes • ai models
+T1-55259B20	ai models • editor
+T1-4FF06AC9	fold_
+T1-6E4FD87C	AI Models
+T1-9369FF62	Choose a new package folder name
+T1-F27A5409	Complete registry
+T1-8E66986A	Import external nnU-Net v2 model
+T1-99EE0C82	Load adjacent model.json
+T1-0A3DF517	Model Package Builder
+T1-8AC60821	Model preparation
+T1-7E321913	Save model metadata as a new JSON file
+T1-023AB4F1	Select AI model folder
+T1-14119CE0	Select artifact source root
+T1-F5DF924A	Import a package
+T1-948BFF3B	Open AI Models
+T1-7F0EBABD	Verify the selected model
+T1-E6CCF7CC	Remove managed AI model
+T1-E394E465	Copying and verifying selected artifacts
+T1-51AF2EF9	Copying and verifying selected model artifacts
+T1-6438024B	Hashing explicitly declared artifact files
+T1-A7121B83	Inspecting model.json and declared artifacts
+T1-6B9A2931	Looking for nnU-Net results
+T1-07387DCB	Reading installed model versions
+T1-263BCD59	Reading nnU-Net metadata
+T1-A621969A	Rechecking reviewed model files
+T1-38FDDE10	Verifying and copying declared deployment artifacts
+T1-136F6BC1	Verifying declared model artifacts and reading metadata
+T1-E6A549A1	Verifying model files
+T1-B91927D4	Verifying selected artifacts
+T2-ECC0F094	Execute dependent model steps
+T2-2306E06B	Select a label-guided slice
+T2-CE66C843	Available operation to add • Binary closing
+T2-5204BFFF	Available operation to add • Binary opening
+T2-E12403C6	Available operation to add • Keep largest N connected components
+T2-13F8B32F	Available operation to add • Keep largest connected component
+T2-5E2A3FE5	Available operation to add • Remove small components
+T2-4586957B	editor • Keep v… — …
+T2-B21DBD52	editor • Use v… — …
+T2-B0DFADD3	Add operation
+T2-67A52940	Advanced operations
+T2-3FF94829	Available operation to add
+T2-23F159A5	Cancel • Postprocessing Dialog
+T2-F31C6F24	Configured AI workflow revision
+T2-A5CA24E2	Configured immutable AI workflows
+T2-42E0574E	Declared AI model pipeline stages
+T2-655913DF	Display name:
+T2-A42DE043	Duplicate / configure
+T2-B9C66900	Export workflow JSON
+T2-01F3F77F	Import workflow JSON
+T2-CD321D46	Labels (processed independently)
+T2-E9D62605	Model output
+T2-3C7C16D0	Model package version for stage first
+T2-F430923E	Model package version for stage second
+T2-76A8A7DA	Move earlier
+T2-76132FB0	Move later
+T2-F223C295	Ordered model postprocessing recipe
+T2-0AE15699	Remove • Postprocessing Dialog
+T2-C9151EF8	Reset to None
+T2-81D40E18	Save settings
+T2-3FE2ECB9	Workflow Configure Dialog • Cancel
+T2-4B411CE4	Workflow Configure Dialog • Save
+T2-C0477442	Workflow Configure Dialog • editor
+T2-57D704A5	Configure model postprocessing
+T2-0725C0A2	Create workflow
+T2-35DF3792	Duplicate and configure AI workflow
+T2-F28867E3	Export AI workflow JSON
+T2-48F0B640	Select AI workflow JSON
+T2-BCDE1A51	Replace workflow export?
+T2-D2BBD572	Checking workflow model versions
+T3-95431857	Adopt reviewed outputs
+T3-3D1EF8AF	Prediction authorship
+T3-D15A3A8F	Compute device • CPU
+T3-47CD4CE0	Compute device • NVIDIA CUDA device …
+T3-3B3EBEBA	Dilation
+T3-63DE2BA5	Erosion
+T3-F9C57C33	Fill holes
+T3-C21149F3	Remove small components (voxel count)
+T3-BF55687A	AI Inference
+T3-DD0FC54E	AI engine setup
+T3-1F9ADE52	Accept reviewed outputs as new segmentations
+T3-79A97738	Advanced / Technical details
+T3-534D7E31	Cancel / discard
+T3-6338F662	Check again
+T3-FF1ACD5C	Close •
+T3-E4DF5B9C	Close • AIPrediction Dialog
+T3-E976680A	Compute device
+T3-4BBEA8F0	I acknowledge the workflow warning and its experimental use
+T3-3B761EFF	I confirm this CT is suitable and trust the selected model files for this run
+T3-9A1AC897	I confirm this original image is CT in HU and is compatible with this model’s expected input
+T3-EE4A6BAA	I have inspected this output and its coverage for acceptance
+T3-E0CE68DF	I trust the exact reviewed model files and their source
+T3-23562859	Manage models and workflows
+T3-11301C86	Native axial slice (1-based; 2D only)
+T3-56C1CD70	Original source
+T3-4E1EB391	Prediction output to review
+T3-33228EAD	Resolve setup
+T3-405A9C3E	Review input and model
+T3-9C685F9D	Run segmentation / Test component
+T3-8D9B1230	Slice metadata Text field
+T3-6EC0B761	Temporary preview native slice
+T3-0FE66A9A	Workflow
+T3-179A6F58	Segmentation details
+T3-2413E7BD	Checking reviewed source/model binding
+T3-2A2CF84E	Preparing reviewed segmentations
+T3-FA54F836	Verifying exact model files
+T3-AF34E078	Binary closing • Radius
+T3-4B09C495	Binary opening • Radius
+T3-3BB347AD	Dilation • Radius
+T3-7CFD7977	Erosion • Radius
+T3-FC879BA5	Keep largest N connected components • Number to retain
+T3-6F68249E	Remove small components (voxel count) • Minimum component size
+T3-BD776E53	Remove small components • Minimum component volume
+U1-F8905347	Legacy project migration
+U1-523FE039	Restore a project
+U1-E6EB899F	Source references
+U1-333ED43B	Confirm project workspace change • Cancel
+U1-A3F16F09	Confirm project workspace change • Open
+U1-7D4D3ED8	Confirm project workspace change • Save
+U1-C63F2947	Open Project
+U1-5151F7E5	Replace workspace
+U1-CBFCA36B	Save Project
+U1-CB9BB926	Save Project As
+U1-A3A201FF	Open PiriView workspace
+U1-216BA0FE	Open project workspace
+U1-288DA1FC	Save PiriView workspace
+U1-9B855432	Open project
+U1-F5248C10	Save project
+U1-93B93993	Save project under a new name
+U1-B4FFD4B4	Replace saved project?
+U1-41DCC4E9	Unsaved vascular changes
+U1-4149C992	Checking exportable series
+U1-C21B0C34	Exporting original images and separate segmentations
+U1-35FDD773	Preparing and validating the saved workspace
+U1-379C6E4A	Reading project and verifying image files
+U1-92A57D87	Saving workspace and embedded segmentations
+U2-6B9D38C8	Resolve missing inputs
+U2-AB0A81CB	Cancel • Source Recovery Dialog
+U2-0D4947B7	Continue
+U2-1D9CD0F5	Locate file
+U2-928E45B6	Search folder
+U2-6AC1C8C8	Source Recovery Dialog • items
+U2-E800335A	Locate original image file
+U2-F58758BC	Locate project images
+U2-44FF1909	Search for original images
+U2-44EA1D6D	Searching and verifying original images
+U2-287AD771	Verifying original file
+V1-C11CEFBA	Include Names privacy check
+V1-81968EE8	Cases • All project cases (…)
+V1-4A2ACEE4	Cases • Selected cases (…)
+V1-2AC48AEB	Also export one binary mask per label
+V1-6AA7A49F	Cases
+V1-6DC15957	Choose new folder
+V1-D39B6B3F	Export images and segmentations
+V1-AA84DF08	Export • Project Export Dialog
+V1-ED868DF4	Image series and associated segmentations
+V1-5397D3D5	Include case, patient/group, image, segmentation and label names
+V1-D9B7E994	New export folder
+V1-4B72B6EB	Project Export Dialog • Cancel
+V1-DF231039	Project Export Dialog • Save
+V1-3B1F5C5C	Select series separately from labels • Export image NIfTI
+V1-4E99CE89	Start selection of eligible items • All
+V1-B78A27A5	Start selection of eligible items • Clear
+V1-37E4B3C4	Start selection of eligible items • Images only
+V1-1FD3FC51	Start selection of eligible items • Segmentations only
+V1-80BA17D1	Export images and segmentations
+V1-8279DAB1	New export folder
+V2-D1FBA335	3D image metadata
+V2-D3A35F7D	Masked export bundle
+V2-2859940D	format • Unpacked folder
+V2-9267391A	format • ZIP package
+V2-5E015F18	Advanced export
+V2-1EF78EA0	Include explicit validity NIfTI maps
+V2-BB4F3668	Masked Export Dialog • Cancel
+V2-EACC7FED	Masked Export Dialog • Save
+V2-9E308BF1	Masked Export Dialog • format
+V2-3C59713E	Choose parent folder for a new masked-result folder
+V2-BE9E5520	Export masked result
+V2-E6E92FB5	Export masked result
+V2-6AE561CD	New export folder
+V2-E63CC8CD	Preparing numerical package
+W1-D969FFB3	Restore colors
+W1-F269C829	Performance/Quality • Automatic
+W1-1624E0B0	Performance/Quality • Balanced
+W1-5BD79002	Performance/Quality • Fast
+W1-6F15A5BD	Performance/Quality • Maximum
+W1-D0760A4A	Performance/Quality • Performance
+W1-F62CEA98	Performance/Quality • Quality
+W1-CC720B49	Theme • Dark
+W1-12FDB9DF	Theme • Light
+W1-D50AA9FA	Theme • System
+W1-7E7F2FC6	Area (mm²)
+W1-998FA0A5	Choose measurement label text color
+W1-314601E8	Choose measurement line color
+W1-48DDDFE2	Choose measurement selected line color
+W1-7BC1AA49	Circle diameter (mm)
+W1-0E831AA7	Circle radius (mm)
+W1-022EC1A9	Display
+W1-A05B574E	Distance (mm)
+W1-0CD3886C	Maximum
+W1-00035272	Mean
+W1-4B781805	Measurements
+W1-0356B0DD	Minimum
+W1-DCFE9839	Name
+W1-66743DC0	Note
+W1-992AC732	Performance/Quality
+W1-A9655B4D	Pixel count
+W1-AF617FD7	Preferences
+W1-D200EDB7	Preferences Dialog • Apply
+W1-3705FCD0	Preferences Dialog • Cancel
+W1-2C429384	Preferences Dialog • Ok
+W1-A8C5539C	ROI fill
+W1-852851FF	ROI length / width (mm)
+W1-A785859E	ROI length / width lines
+W1-D6EAA850	Restore default colors
+W1-4A136211	Restore measurement defaults
+W1-79C93FAB	Standard deviation
+W1-861452C7	Statistics
+W1-25ED02B9	Theme
+W1-252513C6	Toggle light / dark theme
+W1-42666969	color buttons[axial]
+W1-8B77BD4C	color buttons[coronal]
+W1-556B3188	color buttons[crosshair]
+W1-EF8108D0	color buttons[sagittal]
+W1-BA4D2E32	Preferences
+W1-9E1E3880	measurements • color
+W1-4180E158	measurements • fill opacity
+W1-7B139FA6	measurements • selected color
+W1-7C48AB72	measurements • show area
+W1-73FD06B0	measurements • show count
+W1-5DB40AE8	measurements • show diameter
+W1-2557F7C5	measurements • show distance
+W1-198A6337	measurements • show max
+W1-CC5FB2F5	measurements • show mean
+W1-34C3EAA1	measurements • show min
+W1-97328161	measurements • show name
+W1-D61B8948	measurements • show note
+W1-431B190D	measurements • show radius
+W1-4B29C180	measurements • show roi axes
+W1-182881CC	measurements • show roi dimensions
+W1-7EC19E1C	measurements • show sd
+W1-DE57D3B2	measurements • text color
+W1-A382E5D6	overlay colors • axial
+W1-55541B9E	overlay colors • coronal
+W1-FA319C86	overlay colors • crosshair
+W1-60C055B0	overlay colors • sagittal
+W1-C3C3640B	rendering performance
+W1-D5F130F7	theme
+W2-3B2B883C	Reset measurement appearance
+W2-FA644C79	cursor value overlay
+W2-CF959F8D	roi assistance • edge attraction
+W2-6804CCD8	roi assistance • magnetic guidance
+W2-439E78EF	roi assistance • maximum area mm2
+W2-549EDB5C	roi assistance • minimum tolerance
+W2-D3DBC559	roi assistance • search margin mm
+W2-A2F53DDE	roi assistance • seed radius mm
+W2-0387E342	roi assistance • sensitivity sd
+W2-9913D5DA	roi assistance • smoothing mm
+W2-F537AA51	seed growth mode
+W2-4DE25825	seed preview
+W2-9BB79790	seed threshold mode
+W2-9A11A8F7	segment brush diameter mm
+W2-35378951	statistics decimals
+W2-2F36313A	statistics export format
+W2-52CA9915	statistics metrics
+W2-BF811565	statistics sections
+W2-253C62E4	statistics setup metrics
+X1-893E5D1E	Known-account offline eligibility
+X1-B58CE1AC	Local identity backup
+X1-3E2A6E7F	Session restoration
+X1-17086FA2	Account
+X1-3EABD6CF	Complete account • Back to sign in
+X1-7ED274DF	Complete account • Save profile
+X1-341E8742	Create account • Back to sign in
+X1-D248D13F	Create account • Create account
+X1-DC1B7E6A	Exit
+X1-14301EC5	Main Window • identity
+X1-CCC07BC4	New password • Back to sign in
+X1-8BFF09CB	New password • Set password
+X1-90C7CF64	Reset password • Back to sign in
+X1-B2FAFC78	Reset password • Send recovery code
+X1-714ADF3D	Show password
+X1-B66B9A15	Sign in for collaboration / Sign out
+X1-0F78425A	Sign in for collaboration…
+X1-991523D9	Sign out to local workspace
+X1-3D0A1E60	Verify your email • Back to sign in
+X1-40621508	Verify your email • Resend code
+X1-AAAB6522	Verify your email • Verify
+X1-64CB5918	Welcome back • Create account
+X1-D6C25B8C	Welcome back • Forgot password
+X1-8884322A	Welcome back • Sign in
+X1-965C2437	Work offline
+X1-9CF217AA	complete • Display name
+X1-2D2A3E62	complete • Username
+X1-D26B7191	create • Confirm password
+X1-4F5176AC	create • Display name
+X1-4A1EE756	create • Email
+X1-708D8E70	create • Password
+X1-5F5C3F50	create • Username
+X1-0C26C0DA	forgot • Email
+X1-18E8B339	reset • Confirm new password
+X1-5891DDBA	reset • New password
+X1-BC90EC9F	reset • Recovery code
+X1-CD95BF90	sign_in • Email or username
+X1-6873B8F3	sign_in • Password
+X1-C1827B6F	verify • Verification code
+X1-E37C63FE	PiriView
+X1-1402671E	Submit focused account form
+X1-F400E994	Switch between collaboration sign-in and the local workspace
+X1-97862F41	Switch workspace
+X2-0F23402F	Account password recovery
+X2-2A8A6361	Invitation acceptance
+X2-5A0E5565	Revoke project membership
+X2-E7853CC8	Verify collaborator identity
+Y1-8910583E	Current-page search
+Y1-7CCEC3D7	AI model registry
+Y1-462B51FA	Account configuration example
+Y1-EEF13AD6	Apache License 2.0
+Y1-1C01492F	Contributing
+Y1-62D3BA45	Copyright and provenance
+Y1-EC5E7C7E	External nnU-Net models
+Y1-31F4BB3D	Image and segmentation export
+Y1-990C3251	Installation
+Y1-97F5D88E	Large heatmaps
+Y1-62B6A660	Open images and segmentations
+Y1-CEA9373E	Optional collaboration
+Y1-E3BE6DD7	Project storage and access
+Y1-C577A6C7	Research use and validation
+Y1-35ED0940	Security and privacy
+Y1-5A070879	Statistics
+Y1-D0C544AA	About PiriView
+Y1-3F5DE01F	Back • Help Dialog
+Y1-F48D8767	Cite PiriView
+Y1-3F418E68	Copy citation
+Y1-BA3BFCD0	Find in page
+Y1-ABE5C94C	Find next
+Y1-CBBDED86	Frequently Asked Questions
+Y1-155BDD9D	Help Dialog • Close
+Y1-9336D827	Help topic
+Y1-5377B32D	License
+Y1-3E4BC233	Open reference menu • Help
+Y1-BFB4B62F	Third-Party Notices
+Y1-3D6930F1	User Guide
+Y1-35805BF6	Find the next occurrence in the open Help document
+Y1-6135EF25	Open the User Guide
+Y2-A01FCD80	Confidential reporting
+Y2-DE9B2EAD	Missing resource recovery
+Y2-963D2C43	GitHub Repository
+Y2-545E1312	Report an Issue
+Y1-BROWSE	Browse topic tree
+Y1-SEARCH	Search all Help
+Y1-FORWARD	Forward
+Y1-ENLARGE	Enlarge figure
+Y1-RELATED	Related topics
